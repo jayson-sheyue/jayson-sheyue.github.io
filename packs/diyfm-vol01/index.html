@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DIYFM Vol.01《冰箱里的午餐乌龙》资源包 — 枕月仙人的妙妙屋</title>
+  <meta name="description" content="DIYFM 英语来信电台 Vol.01《冰箱里的午餐乌龙》离线频道包 (.zip)、音频下载、在线试听与完整双语台本。" />
+  <link rel="icon" type="image/jpeg" href="../../assets/art/moonsage-portrait.jpg" />
+  <style>
+    :root {
+      --bg: #f8efde;
+      --surface: #fcf6ea;
+      --surface-hover: #fffbf2;
+      --surface-soft: rgba(92, 72, 54, 0.06);
+      --border: rgba(62, 48, 37, 0.2);
+      --border-strong: rgba(52, 39, 29, 0.42);
+      --text: #2a2019;
+      --text-secondary: #5a493c;
+      --text-muted: #877260;
+      --primary: #5e8039;
+      --primary-fg: #fdfaf3;
+      --gold: #e6ad3c;
+      --gold-soft: rgba(230, 173, 60, 0.16);
+      --ochre: #c86d2e;
+      --ochre-soft: rgba(209, 130, 62, 0.13);
+      --shadow: 4px 5px 0px rgba(52, 39, 29, 0.11), 0 14px 32px rgba(52, 39, 29, 0.07);
+      --font-serif: "Iowan Old Style", "Palatino Linotype", "Songti SC", "STSong", Georgia, serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans", sans-serif;
+      --font-mono: "SF Mono", "JetBrains Mono", Menlo, monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      max-width: 100%;
+      overflow-x: clip;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(238, 188, 82, 0.22), transparent 42%),
+        radial-gradient(circle at 88% 16%, rgba(116, 152, 74, 0.14), transparent 38%),
+        var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .wrap {
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 20px 16px 56px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 14px;
+      background: rgba(252, 245, 232, 0.92);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 3px 4px 0px rgba(52, 39, 29, 0.08);
+      margin-bottom: 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid var(--border-strong);
+      flex-shrink: 0;
+    }
+
+    .brand span {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .nav-back {
+      flex-shrink: 0;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border-strong);
+      background: var(--surface);
+      transition: transform 0.15s ease;
+    }
+    .nav-back:hover { transform: translateY(-1px); background: var(--surface-hover); }
+
+    .wechat-tip {
+      display: none;
+      margin-bottom: 16px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: #fff4dc;
+      border: 1.5px solid #d4942a;
+      color: #5b3b09;
+      font-size: 13.5px;
+      line-height: 1.55;
+    }
+    .wechat-tip.is-visible { display: block; }
+    .wechat-tip strong { color: #3a2403; }
+
+    .card {
+      background: var(--surface);
+      border: 1.5px solid var(--border-strong);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      padding: 20px 18px;
+      margin-bottom: 16px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+      background: rgba(94, 128, 57, 0.12);
+      border: 1px solid rgba(94, 128, 57, 0.32);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-family: var(--font-serif);
+      font-size: clamp(22px, 5.2vw, 30px);
+      line-height: 1.28;
+      letter-spacing: -0.01em;
+    }
+
+    .subtitle {
+      margin: 0 0 14px;
+      color: var(--text-secondary);
+      font-size: 14.5px;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .pill {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+    }
+
+    .player-box {
+      padding: 14px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(230, 173, 60, 0.14), rgba(94, 128, 57, 0.08));
+      border: 1.5px solid var(--border);
+    }
+
+    .player-label {
+      font-size: 13px;
+      font-weight: 700;
+      margin: 0 0 8px;
+      color: var(--text);
+    }
+
+    audio {
+      width: 100%;
+      height: 40px;
+      display: block;
+    }
+
+    .section-title {
+      margin: 0 0 12px;
+      font-family: var(--font-serif);
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .dl-grid {
+      display: grid;
+      gap: 10px;
+    }
+
+    .dl-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 13px 14px;
+      border-radius: 14px;
+      border: 1.5px solid var(--border);
+      background: var(--surface-hover);
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .dl-item.is-primary {
+      border-color: var(--primary);
+      background: rgba(94, 128, 57, 0.07);
+    }
+
+    .dl-info { min-width: 0; }
+    .dl-name {
+      font-weight: 700;
+      font-size: 14.5px;
+      margin-bottom: 2px;
+      word-break: break-word;
+    }
+    .dl-desc {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    .btn {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      border: 1.5px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      border-color: #466328;
+      color: var(--primary-fg);
+    }
+
+    .btn:active { transform: scale(0.98); }
+
+    .copy-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: var(--surface-soft);
+      border: 1px dashed var(--border-strong);
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    .copy-url {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text);
+      word-break: break-all;
+    }
+
+    .steps {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--text-secondary);
+      font-size: 14px;
+    }
+    .steps li { margin-bottom: 8px; }
+    .steps strong { color: var(--text); }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    details {
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--surface-hover);
+      padding: 12px 14px;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 14.5px;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    summary::-webkit-details-marker { display: none; }
+
+    .turn {
+      padding: 12px 0;
+      border-bottom: 1px dashed var(--border);
+    }
+    .turn:last-child { border-bottom: none; padding-bottom: 0; }
+    .speaker {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      color: #6b4506;
+      margin-bottom: 6px;
+    }
+    .en {
+      margin: 0 0 6px;
+      font-size: 14.5px;
+      color: var(--text);
+    }
+    .zh {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      background: var(--surface-soft);
+      padding: 8px 10px;
+      border-radius: 10px;
+    }
+
+    .expr-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .expr-card {
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--ochre-soft);
+      border: 1px solid rgba(200, 109, 46, 0.28);
+      font-size: 13.5px;
+    }
+    .expr-card strong {
+      font-size: 14.5px;
+      color: var(--text);
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 560px) {
+      .dl-item {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .dl-item .btn {
+        width: 100%;
+      }
+      .copy-bar {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .copy-bar .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="../../">
+        <img src="../../assets/art/moonsage-portrait.jpg" alt="枕月仙人头像" />
+        <span>枕月仙人的妙妙屋 · 伴学资料架</span>
+      </a>
+      <a class="nav-back" href="../../">返回妙妙屋 →</a>
+    </header>
+
+    <div id="wechatTip" class="wechat-tip" role="note">
+      <strong>💡 微信内打开提示：</strong><br />
+      音频可以直接在下方点播放收听。如需保存 <code>.zip</code> 离线包或音频文件到本地，微信内置浏览器可能会拦截文件下载——请点右上角 <strong>「···」→「在默认浏览器打开」</strong>（或点下方复制链接到手机/电脑浏览器打开）即可直接下载！
+    </div>
+
+    <section class="card">
+      <div class="eyebrow">📻 DIYFM 双语来信电台 · Vol.01</div>
+      <h1>冰箱里的午餐乌龙</h1>
+      <p class="subtitle">在公司公用冰箱拿错同款蓝饭盒、一口气吃光同事 Dave 的超辣咖喱，还把空饭盒藏在了桌下……</p>
+      <div class="meta-row">
+        <span class="pill">英语 · 初级 (Beginner)</span>
+        <span class="pill">时长 2 分 43 秒</span>
+        <span class="pill">核心词组：mix-up · own up to · make things awkward</span>
+      </div>
+
+      <div class="player-box">
+        <p class="player-label">🎧 在线直听（含轻背景音乐 · 建议先盲听一遍）</p>
+        <audio controls preload="metadata" src="./diyfm-vol01-lunchbox-mixup.m4a">
+          你的浏览器暂不支持内置播放，请点击下方下载音频收听。
+        </audio>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">📦 离线资料包与音频下载</h2>
+      <div class="dl-grid">
+        <div class="dl-item is-primary">
+          <div class="dl-info">
+            <div class="dl-name">1. DIYFM 离线频道包 (.zip · 7.5 MB)</div>
+            <div class="dl-desc">内含完整双语台本、重点表达与音频；直接导入 DIYFM 即可离线重放</div>
+          </div>
+          <a class="btn btn-primary" href="./diyfm-vol01-lunchbox-mixup.zip" download="DIYFM_Vol01_冰箱里的午餐乌龙.zip">下载 .zip</a>
+        </div>
+
+        <div class="dl-item">
+          <div class="dl-info">
+            <div class="dl-name">2. 轻量音频单文件 (.m4a · 669 KB)</div>
+            <div class="dl-desc">体积小省流量，手机自带播放器 / 车载都能直接播</div>
+          </div>
+          <a class="btn" href="./diyfm-vol01-lunchbox-mixup.m4a" download="DIYFM_Vol01_冰箱里的午餐乌龙.m4a">下载 .m4a</a>
+        </div>
+
+        <div class="dl-item">
+          <div class="dl-info">
+            <div class="dl-name">3. 原始无损音频 (.wav · 7.5 MB)</div>
+            <div class="dl-desc">24kHz 原声未压缩版本，适合导入剪辑或本地存档</div>
+          </div>
+          <a class="btn" href="./diyfm-vol01-lunchbox-mixup.wav" download="DIYFM_Vol01_冰箱里的午餐乌龙.wav">下载 .wav</a>
+        </div>
+      </div>
+
+      <div class="copy-bar">
+        <div>
+          <div>当前页直链（方便发到电脑或浏览器保存文件）：</div>
+          <div class="copy-url" id="pageUrlText">https://jayson-sheyue.github.io/packs/diyfm-vol01/</div>
+        </div>
+        <button class="btn" type="button" id="copyBtn">复制直链</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">🛠️ 3 步把 <code>.zip</code> 导入 DIYFM 离线收听</h2>
+      <ol class="steps">
+        <li>点击上方 <strong>「下载 .zip」</strong>，把离线频道包保存到手机或电脑本地。</li>
+        <li>打开 <strong>DIYFM 灵感电台</strong> 网页版（无需安装与配置），或从妙妙屋下载 Mac / Android 客户端。</li>
+        <li>在首页下方的频道区点击右上角 <strong>「+ 导入频道包 (.zip)」</strong>，选中刚下载的压缩包即可随时离线回听。</li>
+      </ol>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://jayson-sheyue.github.io/DIYFM/" target="_blank" rel="noopener noreferrer">打开 DIYFM 网页版 →</a>
+        <a class="btn" href="../../#diyfm">去妙妙屋下 Mac / 安卓版</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">✨ 本期 3 个职场急救表达</h2>
+      <div class="expr-list">
+        <div class="expr-card">
+          <strong>1. mix-up</strong>（n. 搞混、拿错、乌龙事件）<br />
+          原句：<em>That is a classic fridge <strong>mix-up</strong>.</em> / <em>It was an <strong>honest mistake</strong>.</em>
+        </div>
+        <div class="expr-card">
+          <strong>2. own up to (something)</strong>（主动坦白承认小错误或糗事）<br />
+          原句：<em>In the moment, it is hard to <strong>own up to</strong> something so silly.</em>
+        </div>
+        <div class="expr-card">
+          <strong>3. make things awkward</strong>（把关系或气氛弄僵、变尴尬）<br />
+          高情商救场句：<em>"Dave, I am so sorry, I took your curry by mistake yesterday. Let me buy you lunch today."</em>
+        </div>
+      </div>
+
+      <div style="margin-top: 14px;">
+        <details>
+          <summary>
+            <span>📖 展开完整 8 轮英中双语台本</span>
+            <span style="font-size: 12.5px; color: var(--text-muted);">点击展开 / 收起</span>
+          </summary>
+          <div style="margin-top: 10px;">
+            <div class="turn">
+              <span class="speaker">Host · Turn 1</span>
+              <p class="en">Welcome to the show. Today, we have a fun fictional letter about a classic office moment. A listener writes about an awkward lunch break. They put their blue lunchbox in the office fridge. At noon, they grabbed the box, warmed it up, and ate it. But the food tasted very spicy. They thought, 'Did my partner try a new recipe?' They ate the whole thing anyway. Ten minutes later, their coworker Dave walked into the kitchen looking around. Dave said, 'Hey, has anyone seen my blue lunchbox? I brought spicy curry today!' The writer panicked, hid the empty box under their desk, and stayed quiet.</p>
+              <p class="zh">欢迎来到本期节目。今天我们收到一封很有意思的虚构来信，聊一个办公室里的经典社死瞬间。听众说起了自己那顿尴尬的午饭：早上他把自己的蓝色饭盒放进了公司冰箱。中午一到，他顺手拿起盒子、热好开吃，却觉得今天这顿格外辣，心里还嘀咕：“难道我另一半试了什么新菜谱？”但也没多想，干脆吃了个精光。过了十分钟，同事 Dave 走进茶水间四处张望，问了一句：“嘿，有人看见我的蓝色饭盒吗？我今天带了辣咖喱！”写信人当场慌了神，一把把空饭盒藏在办公桌底下，大气都不敢出。</p>
+            </div>
+            <div class="turn">
+              <span class="speaker">Guest · Turn 2</span>
+              <p class="en">Oh no! That is a classic fridge mix-up. You are sitting there with a full belly, holding the evidence of the crime. I can understand why the writer froze. In that moment, your brain thinks: if I speak, everyone will look at me. It felt like telling the truth would make things awkward between teammates.</p>
+              <p class="zh">哎呀！这就是标准的“冰箱拿错盒”大乌龙。肚子吃得饱饱的，手里还攥着“作案证据”。太能理解写信人为什么当时僵住了——那一瞬间大脑只有一个念头：我要是一开口，全办公室都得看过来。仿佛一说实话，同事之间的气氛马上就会变得很尴尬。</p>
+            </div>
+            <div class="turn">
+              <span class="speaker">Host · Turn 3</span>
+              <p class="en">Right. In the moment, it is hard to own up to something so silly. You think, 'I just ate Dave's food. How do I explain that?' But running away makes you feel like a thief. The writer asked us: should they tell Dave tomorrow, or just forget it ever happened?</p>
+              <p class="zh">没错，当场要主动承认这种又蠢又糗的事确实挺难开口的。你会想：“我刚把 Dave 的饭全炫完了，这让我怎么解释啊？”可躲着不说，反倒让自己心里像做贼一样。写信人问咱们：明天到底该不该跟 Dave 坦白，还是干脆当这事没发生过？</p>
+            </div>
+            <div class="turn">
+              <span class="speaker">Guest · Turn 4</span>
+              <p class="en">I think staying silent will only make things awkward in the long run. Imagine Dave finding that empty container in the trash can tomorrow! That looks much worse. A lunch mix-up happens in almost every shared kitchen. People buy the same plastic boxes all the time. It was an honest mistake, not a crime.</p>
+              <p class="zh">我觉得一直闷着不说，长远来看只会让局面更尴尬。你想想，要是 Dave 明天在垃圾桶里翻出那个空饭盒，那画面可比现在糟糕多了。几乎每个公用茶水间都发生过拿错午饭的乌龙——大家老买一模一样的塑料饭盒嘛。这明明是个无心之失，又不是什么犯罪。</p>
+            </div>
+            <div class="turn">
+              <span class="speaker">Host · Turn 5</span>
+              <p class="en">That is so true. It was just a simple lunchbox mix-up. When two boxes look the same, anyone could grab the wrong one. Dave was probably just hungry and confused. If the writer can just own up to it directly, the tension disappears.</p>
+              <p class="zh">太对了，说到底就是一场简简单单的饭盒乌龙。两个盒子长得一样，换谁都可能拿错。Dave 当时估计也只是饿着肚子有点懵。如果写信人能直接坦白说明白，那股紧绷的尴尬劲儿立马就散了。</p>
+            </div>
+            <div class="turn">
+              <span class="speaker">Guest · Turn 6</span>
+              <p class="en">Exactly. You can walk over tomorrow morning and say, 'Dave, I am so sorry, I took your curry by mistake yesterday. Let me buy you lunch today.' That turns an embarrassing moment into a warm conversation. When you own up to a funny mistake, people usually laugh and understand.</p>
+              <p class="zh">就是这样。完全可以明天早上一早走过去说：“Dave 真不好意思，我昨天不小心拿错了你的咖喱。今天我请你吃午饭吧。”这一句话就能把社死瞬间变成一段暖心的聊天。只要你大大方方承认一个好笑的小失误，大家通常会一笑置之、完全理解。</p>
+            </div>
+            <div class="turn">
+              <span class="speaker">Host · Turn 7</span>
+              <p class="en">Yes! Food brings people together, especially when you replace it with fresh takeout. It beats hiding behind your desk all afternoon, hoping no one smells the curry.</p>
+              <p class="zh">是的！美食本来就能拉近距离，尤其是你再赔上一顿热乎新外卖的时候。总比整个下午缩在工位后面祈祷没人闻见咖喱味儿强多了。</p>
+            </div>
+            <div class="turn">
+              <span class="speaker">Guest · Turn 8</span>
+              <p class="en">And maybe buy a bright sticker for your box tonight. That way, you will never have another mix-up by the fridge!</p>
+              <p class="zh">哦对，今晚记得给自己的饭盒买张亮眼点的贴纸。这样在冰箱旁边就再也不会拿混啦！</p>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <footer class="footer">
+      枕月仙人的妙妙屋 · MoonSage's Wonder House · 开源免费无广告
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var ua = navigator.userAgent || '';
+      if (/MicroMessenger/i.test(ua)) {
+        var tip = document.getElementById('wechatTip');
+        if (tip) tip.classList.add('is-visible');
+      }
+
+      var copyBtn = document.getElementById('copyBtn');
+      var urlEl = document.getElementById('pageUrlText');
+      if (copyBtn && urlEl) {
+        var canonical = 'https://jayson-sheyue.github.io/packs/diyfm-vol01/';
+        if (location.protocol === 'https:' && location.hostname === 'jayson-sheyue.github.io') {
+          canonical = location.href;
+        }
+        urlEl.textContent = canonical;
+        copyBtn.addEventListener('click', function () {
+          var markCopied = function () {
+            copyBtn.textContent = '已复制 ✓';
+            setTimeout(function () { copyBtn.textContent = '复制直链'; }, 2000);
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(canonical).then(markCopied).catch(fallbackCopy);
+          } else {
+            fallbackCopy();
+          }
+          function fallbackCopy() {
+            var ta = document.createElement('textarea');
+            ta.value = canonical;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); markCopied(); } catch (e) {}
+            document.body.removeChild(ta);
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
