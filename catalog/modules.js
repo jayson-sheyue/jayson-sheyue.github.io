@@ -818,9 +818,9 @@ export const INITIAL_MODULES = [
   {
     id: 'pintool',
     category: 'desktop-efficiency',
-    pinned: true,
-    pinnedRank: 4,
-    pinnedTag: 'latest',
+    pinned: false,
+    pinnedRank: 6,
+    pinnedTag: '',
     feedbackToolOption: 'PinTool · 钉图',
     kind: 'desktop-app',
     span: 'standard',
@@ -1282,8 +1282,8 @@ export const INITIAL_MODULES = [
   {
     id: 'herogame',
     category: 'creative-play',
-    pinned: false,
-    pinnedRank: 6,
+    pinned: true,
+    pinnedRank: 4,
     pinnedTag: 'latest',
     feedbackToolOption: 'HeroGame · 英灵大乱斗',
     kind: 'web-tool',
