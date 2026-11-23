@@ -583,7 +583,7 @@ export const INITIAL_MODULES = [
     accent: 'gold',
     stamp: 'No. 03',
     icon: '📻',
-    version: 'v2.4.8',
+    version: 'v2.4.9',
     platforms: ['macos', 'android', 'web'],
     githubRepo: 'jayson-sheyue/DIYFM',
     githubUrl: 'https://github.com/jayson-sheyue/DIYFM',
@@ -634,22 +634,22 @@ export const INITIAL_MODULES = [
         {
           label: 'macOS Universal (.dmg)',
           shortLabel: 'macOS .dmg',
-          arch: 'Universal · v2.4.8',
-          url: 'https://github.com/jayson-sheyue/DIYFM/releases/download/v2.4.8/DIYFM-2.4.8-mac-universal.dmg',
+          arch: 'Universal · v2.4.9',
+          url: 'https://github.com/jayson-sheyue/DIYFM/releases/download/v2.4.9/DIYFM-2.4.9-mac-universal.dmg',
         },
         {
           label: 'macOS Universal Archive (.zip)',
           shortLabel: 'macOS .zip',
-          arch: 'Universal · v2.4.8',
-          url: 'https://github.com/jayson-sheyue/DIYFM/releases/download/v2.4.8/DIYFM-2.4.8-mac-universal.zip',
+          arch: 'Universal · v2.4.9',
+          url: 'https://github.com/jayson-sheyue/DIYFM/releases/download/v2.4.9/DIYFM-2.4.9-mac-universal.zip',
         },
       ],
       android: [
         {
           label: 'Android Client (.apk)',
           shortLabel: 'Android .apk',
-          arch: 'Android 8+ · v2.4.8',
-          url: 'https://github.com/jayson-sheyue/DIYFM/releases/download/v2.4.8/DIYFM-2.4.8-android.apk',
+          arch: 'Android 8+ · v2.4.9',
+          url: 'https://github.com/jayson-sheyue/DIYFM/releases/download/v2.4.9/DIYFM-2.4.9-android.apk',
         },
       ],
     },
@@ -1273,6 +1273,227 @@ export const INITIAL_MODULES = [
               '默认先移入废纸篓：设置中默认开启「移至废纸篓（推荐）」，清理后先放进系统废纸篓，确认常用软件一切正常再清空。',
               '清理记录一键原路放回：点顶部「清理记录」，每次清理的原始路径都记在账本里，点「恢复到原位置」就能一键放回原处。',
               '内置 SHA-256 安全更新：在「设置」里可随时点「检查更新」，自动核对 GitHub Release 校验值安全升级。',
+            ],
+          },
+        ],
+      },
+    },
+  },
+  {
+    id: 'herogame',
+    category: 'creative-play',
+    pinned: false,
+    pinnedRank: 6,
+    pinnedTag: 'latest',
+    feedbackToolOption: 'HeroGame · 英灵大乱斗',
+    kind: 'web-tool',
+    span: 'standard',
+    accent: 'crimson',
+    stamp: 'No. 06',
+    icon: '⚔️',
+    version: 'v0.1.0',
+    platforms: ['web'],
+    githubRepo: 'jayson-sheyue/herogame',
+    githubUrl: 'https://github.com/jayson-sheyue/herogame',
+    webPreviewUrl: 'https://jayson-sheyue.github.io/herogame/',
+    mediaGallery: [
+      {
+        type: 'image',
+        src: {
+          en: './assets/showcase/herogame-slide1-en.png',
+          ja: './assets/showcase/herogame-slide1-ja.png',
+          zh: './assets/showcase/herogame-slide1-zh.png',
+        },
+        label: {
+          en: 'I · Classic Arcade Hero Select & Stage Preview',
+          ja: 'I · 歴代英霊のクラシック対戦選抜＆ステージプレビュー',
+          zh: '壹 · 经典街机选人界面与分层战场预览',
+        },
+      },
+      {
+        type: 'image',
+        src: {
+          en: './assets/showcase/herogame-slide2-en.png',
+          ja: './assets/showcase/herogame-slide2-ja.png',
+          zh: './assets/showcase/herogame-slide2-zh.png',
+        },
+        label: {
+          en: 'II · Screen-Shattering Super Attacks & Dynamic Calligraphy (Hawking · Singularity)',
+          ja: 'II · 画面を両断する豪快な奥義演出＆筆文字エフェクト（ホーキング・特異点演説）',
+          zh: '贰 · 霍金奇点演说与巨幅错落刀刻奥义演出',
+        },
+      },
+      {
+        type: 'image',
+        src: {
+          en: './assets/showcase/herogame-slide3-en.png',
+          ja: './assets/showcase/herogame-slide3-ja.png',
+          zh: './assets/showcase/herogame-slide3-zh.png',
+        },
+        label: {
+          en: 'III · Pure Phaser 3 Physics Battle at Ilios Tower with Three CPU Tiers',
+          ja: 'III · イリオス天塔での Phaser 3 物理対戦＆三段階の CPU 難易度',
+          zh: '叁 · 伊利奥斯天塔分层对决，支持三档难度与同角色决战',
+        },
+      },
+    ],
+    downloads: {},
+    i18n: {
+      en: {
+        name: 'HeroGame · PVE Arcade Battle',
+        tagline: 'A retro-arcade 2D pixel fighter in your browser — duel mythic and historical figures with screen-shattering supers and zero installation.',
+        tags: ['Web / Browser', 'Phaser 3', 'PVE Arcade', 'Custom Pack Import'],
+        highlights: [
+          'Direct browser play powered by Phaser 3.80.1: no download, no account, no build step — jump right into battle with your physical keyboard',
+          'Iconic hero roster featuring Lu Bu, Newton, Hawking, and Tokugawa Ieyasu with custom specials, air dashes, and full-screen super cut-ins',
+          'Supports custom fighter & stage asset packs (.hgpk.zip) created with HeroGame Studio with hot-swapping and instant language switching',
+        ],
+        setupSteps: [
+          {
+            title: '1 · Play Instantly in Desktop Browser',
+            detail: 'Open the web link in any desktop browser (Chrome, Safari, Edge, Firefox). Recommended with physical keyboard in landscape orientation.',
+          },
+          {
+            title: '2 · Arcade Controls & Combat',
+            detail: 'A/D to move, W to jump (double-jump supported), S to guard. J for normal attack, K for energy skill, L for screen-clearing super.',
+          },
+          {
+            title: '3 · CPU Challenge & Custom Packs',
+            detail: 'Switch CPU difficulty with F (Beginner / Standard / Master), or import community packs (.hgpk.zip) for new fighters and arenas.',
+          },
+        ],
+        usageGuide: [
+          {
+            badge: 'Key Control',
+            title: 'Responsive Street Fighter / KOF Inspired Arcade Controls',
+            bullets: [
+              'Movement: A / D to move left and right, W to jump (supports mid-air double jump), S to crouch and guard.',
+              'Offense: J for normal combo, K for character-specific skill (halberd throw, prism ray), L for full-screen super when energy is full.',
+              'Defensive Dash: Shift for quick dash or recovery dodge when under heavy pressure; Esc to return to character select.',
+            ],
+          },
+          {
+            badge: 'PVE Arena',
+            title: 'Dynamic Layered Arenas & Mirror Matches Against CPU',
+            bullets: [
+              'Multiple battlefield stages: Bronze Sparrow Platform, Lunar Space Station, each with distinct layered platforms and heights.',
+              'Difficulty selector: Switch between Beginner, Standard, and Master CPU AI with F key or on-screen button.',
+              'Mirror matches supported: Both 1P and CPU can pick the same hero to test mastery.',
+            ],
+          },
+          {
+            badge: 'Studio Packs',
+            title: 'Expandable Fighters & Stages via HeroStudio (.hgpk.zip)',
+            bullets: [
+              'Custom asset packs: Import community-made fighter packs and custom stages exported from HeroStudio.',
+              'Instant language switching: Toggle between English and Simplified Chinese seamlessly without restarting matches.',
+              'Pure offline capability: All engine scripts and sprites are bundled locally with zero telemetry or tracking.',
+            ],
+          },
+        ],
+      },
+      ja: {
+        name: 'HeroGame · 英霊大乱闘',
+        tagline: 'ブラウザで今すぐ遊べるレトロピクセル対戦格闘 —— 歴史と伝説の英霊たちを操り、ド派手な奥義でCPUと対決する完全インストール不要のPVEアーケード。',
+        tags: ['ブラウザ対応', 'Phaser 3', 'PVE アーケード', '外部パック読込'],
+        highlights: [
+          'Phaser 3.80.1 駆動の純フロントエンド格闘ゲーム：インストールや会員登録は一切不要。PCキーボードで今すぐプレイ可能',
+          '呂布、ニュートン、ホーキング、徳川家康などの個性豊かな英霊たち。二段ジャンプ、空中ダッシュ、画面を貫くド迫力の刀刻奥義カットイン',
+          'HeroGame Studio（套図工坊）で作成した追加英霊・ステージパック（.hgpk.zip）の動的インポートと日英即時言語切替に対応',
+        ],
+        setupSteps: [
+          {
+            title: '1 · PCブラウザで今すぐプレイ',
+            detail: 'デスクトップブラウザ（Chrome / Safari / Edge 等）でリンクを開くだけ。物理キーボードと横画面でのプレイを推奨。',
+          },
+          {
+            title: '2 · アーケード風操作とバトル',
+            detail: 'A/Dで移動、Wでジャンプ（二段ジャンプ可）、Sで防御。Jで通常攻撃、Kでスキル、Lでエネルギー全開放の必殺奥義。',
+          },
+          {
+            title: '3 · CPU対戦とリソース拡張',
+            detail: 'Fキーで難易度を「初級・標準・達人」に切替可能。外部パック（.hgpk.zip）を読み込んで新キャラクターや新マップを追加可能。',
+          },
+        ],
+        usageGuide: [
+          {
+            badge: '操作一覧',
+            title: 'アーケードライクな軽快キーボード操作',
+            bullets: [
+              '移動＆防御：A/Dで左右移動、Wでジャンプ（二段ジャンプ対応）、Sでしゃがみ防御。',
+              '攻撃＆スキル：Jで通常攻撃コンボ、Kで固有スキル（方天画戟投擲、三稜鏡スペクトル等）、Lで満タンエネルギーによる画面全体奥義。',
+              '緊急脱出：Shiftで前後ダッシュおよび被撃時の緊急回避・離脱。Escキーでいつでも選考画面へ復帰。',
+            ],
+          },
+          {
+            badge: 'CPU対戦',
+            title: '多層ステージと三段階のCPU難易度設定',
+            bullets: [
+              '多彩なピクセルステージ：白門雀台、月面ステーションなど立体的な足場を持つ名ステージを収録。',
+              '難易度切替：Fキーまたは画面ボタンで「初級・標準・達人」の3つのAIレベルを瞬時に切替。',
+              '同キャラ対戦：1PとCPUで同じ英霊を選択可能、実力勝負のミラーマッチを楽しめます。',
+            ],
+          },
+          {
+            badge: '拡張性',
+            title: 'HeroStudio によるカスタムパック（.hgpk.zip）対応',
+            bullets: [
+              '自作パック読込：HeroStudio（套図工坊）から書き出したキャラクターやステージのZIPファイルをインポート可能。',
+              '日英即時切替：対戦中やメニュー画面でも英語と日本語・簡体字中国語をワンクリックでシームレス切替。',
+              '完全ローカル・プライバシー：Phaser 3.80.1を内包し、外部サーバー通信や広告のないクリーン設計。',
+            ],
+          },
+        ],
+      },
+      zh: {
+        name: 'HeroGame · 英灵大乱斗',
+        tagline: '基于 Phaser 3、点开即玩的复古街机像素对战游戏 —— 操纵吕布、牛顿、霍金等传奇英灵，在巨幅刀刻奥义与分层战场中挑战 CPU。',
+        tags: ['网页点开即玩', 'Phaser 3 引擎', 'PVE 街机格斗', '支持外接扩展包'],
+        highlights: [
+          '零门槛网页即开即战：基于 Phaser 3.80.1 纯前端开发，无需下载安装、免登录注册，桌面浏览器搭配实体键盘一秒开打',
+          '奇趣跨界英灵阵容：吕布（赤兔践踏）、牛顿（光谱射线）、霍金（奇点演说），拥有二段跳、闪避脱战与斜向贯穿全屏的刀刻字效奥义演出',
+          '支持导入套图工坊导出的 .hgpk.zip 角色与地图扩展包，中英双语即时切换，内置初级/标准/高手三档 CPU 难度',
+        ],
+        setupSteps: [
+          {
+            title: '① 浏览器点开即玩（推荐电脑实体键盘）',
+            detail: '在电脑浏览器直接打开链接，无需安装任何客户端。选好双方英灵与战场，按 J 或 Enter 即可立即开战。',
+          },
+          {
+            title: '② 经典街机键位与战斗系统',
+            detail: 'A/D 移动、W 跳跃（支持二段跳）、S 防守；Shift 冲刺与闪避脱战；J 普攻、K 消耗能量释放小技能、L 释放满能量巨幅奥义。',
+          },
+          {
+            title: '③ 三档 CPU 挑战与扩展包导入',
+            detail: '按 F 键可循环切换初级、标准、高手 CPU 难度；支持导入 HeroStudio 套图工坊制作的自定义英灵与战场资源包。',
+          },
+        ],
+        usageGuide: [
+          {
+            badge: '键位说明',
+            title: '复刻经典街机手感，键盘即打零延迟',
+            bullets: [
+              '移动与防守：A / D 左右移动、W 跳跃（空中可二次起跳）、S 蹲下防守。',
+              '攻击与连招：J 键普通攻击（空中、蹲姿有独立出招）、K 键释放英灵专属小技能（方天画戟贯穿、三棱镜折射）、L 键释放满能量巨幅刀刻奥义。',
+              '机动脱战：Shift 键极速滑铲/冲刺，受击时按 Shift 可闪避脱离受控状态；Esc 键返回选人。',
+            ],
+          },
+          {
+            badge: '经典对战',
+            title: '分层平台战场与三档 CPU 难度自由挑战',
+            bullets: [
+              '特色像素分层舞台：白门雀台的高台对决、月球空间站的太空纵深，场景内置可跳跃分层平台。',
+              '难度即时调整：按 F 键或点击难度按钮，可在「初级、标准、高手」三档难度中随时切换。',
+              '支持同角色镜像决战：双方均可选择吕布或牛顿，纯凭走位与技能冷却拼细节。',
+            ],
+          },
+          {
+            badge: '扩展生态',
+            title: '套图工坊导入与纯前端零网络依赖',
+            bullets: [
+              '支持自定义拓展包：支持一键导入 HeroStudio（套图工坊）制作的 .hgpk.zip 角色与地图拓展包。',
+              '即时双语无缝切：顶部菜单可一秒切换英文与简体中文，界面文字与刀刻奥义字效同步重绘。',
+              '纯本地即开即战：所有音画与引擎均随静态网页加载，绝不向第三方服务器回传任何个人数据。',
             ],
           },
         ],
