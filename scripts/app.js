@@ -1,5 +1,5 @@
-import { SUPPORTED_LOCALES, UI_STRINGS } from '../catalog/i18n.js?v=20261127b';
-import { STUDIO_PROFILE, CATALOG_CATEGORIES, INITIAL_MODULES } from '../catalog/modules.js?v=20261127b';
+import { SUPPORTED_LOCALES, UI_STRINGS } from '../catalog/i18n.js?v=20261128a';
+import { STUDIO_PROFILE, CATALOG_CATEGORIES, INITIAL_MODULES } from '../catalog/modules.js?v=20261128a';
 
 const STORAGE_KEYS = {
   locale: 'moonsage_atelier_locale_v2',
@@ -399,6 +399,8 @@ function renderPrimaryAction(mod, instanceKey = mod.id) {
         target="_blank"
         rel="noopener noreferrer"
         class="split-main-btn single-radius"
+        data-umami-event="launch-web-tool"
+        data-umami-event-module="${escapeHtml(mod.id)}"
       >
         <span>✦</span>
         <span>${escapeHtml(t('cardWebLaunch'))}</span>
@@ -419,6 +421,9 @@ function renderPrimaryAction(mod, instanceKey = mod.id) {
         target="_blank"
         rel="noopener noreferrer"
         class="download-menu-item"
+        data-umami-event="download-installer"
+        data-umami-event-module="${escapeHtml(mod.id)}"
+        data-umami-event-file="${escapeHtml(inst.label)}"
       >
         <span>↓ ${escapeHtml(inst.label)}</span>
         <span style="font-family: var(--font-mono); font-size: 11px; color: var(--text-muted);">${escapeHtml(inst.arch || inst.osKey)}</span>
@@ -434,6 +439,9 @@ function renderPrimaryAction(mod, instanceKey = mod.id) {
         target="_blank"
         rel="noopener noreferrer"
         class="split-main-btn ${hasMultiple ? '' : 'single-radius'}"
+        data-umami-event="download-installer"
+        data-umami-event-module="${escapeHtml(mod.id)}"
+        data-umami-event-file="${escapeHtml(preferred.shortLabel || preferred.label)}"
       >
         <span>↓</span>
         <span>${escapeHtml(preferred.shortLabel || preferred.label)}</span>
