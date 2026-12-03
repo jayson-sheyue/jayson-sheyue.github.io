@@ -1358,6 +1358,7 @@ export const INITIAL_MODULES = [
     githubRepo: 'jayson-sheyue/herogame',
     githubUrl: 'https://github.com/jayson-sheyue/herogame',
     webPreviewUrl: 'https://jayson-sheyue.github.io/herogame/',
+    webBackupUrl: 'https://jayson-sheyue.itch.io/herogame',
     mediaGallery: [
       {
         type: 'image',
@@ -1403,6 +1404,8 @@ export const INITIAL_MODULES = [
     i18n: {
       en: {
         name: 'HeroGame · PVE Arcade Battle',
+        webLaunchLabel: 'Play Online ↗',
+        webBackupLabel: 'itch.io Mirror ↗',
         tagline: 'A retro-arcade 2D pixel fighter in your browser — duel mythic and historical figures with screen-shattering supers and zero installation.',
         tags: ['Web / Browser', 'Phaser 3', 'PVE Arcade', 'Custom Pack Import'],
         highlights: [
@@ -1456,6 +1459,8 @@ export const INITIAL_MODULES = [
       },
       ja: {
         name: 'HeroGame · 英霊大乱闘',
+        webLaunchLabel: '今すぐ遊ぶ ↗',
+        webBackupLabel: 'itch.io 予備 ↗',
         tagline: 'ブラウザで今すぐ遊べるレトロピクセル対戦格闘 —— 歴史と伝説の英霊たちを操り、ド派手な奥義でCPUと対決する完全インストール不要のPVEアーケード。',
         tags: ['ブラウザ対応', 'Phaser 3', 'PVE アーケード', '外部パック読込'],
         highlights: [
@@ -1509,6 +1514,8 @@ export const INITIAL_MODULES = [
       },
       zh: {
         name: 'HeroGame · 英灵大乱斗',
+        webLaunchLabel: '在线试玩 ↗',
+        webBackupLabel: 'itch.io 备用 ↗',
         tagline: '基于 Phaser 3、点开即玩的复古街机像素对战游戏 —— 操纵吕布、牛顿、霍金等传奇英灵，在巨幅刀刻奥义与分层战场中挑战 CPU。',
         tags: ['网页点开即玩', 'Phaser 3 引擎', 'PVE 街机格斗', '支持外接扩展包'],
         highlights: [

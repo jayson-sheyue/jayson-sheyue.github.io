@@ -1,5 +1,5 @@
 import { SUPPORTED_LOCALES, UI_STRINGS } from '../catalog/i18n.js?v=20261128a';
-import { STUDIO_PROFILE, CATALOG_CATEGORIES, INITIAL_MODULES } from '../catalog/modules.js?v=20261128a';
+import { STUDIO_PROFILE, CATALOG_CATEGORIES, INITIAL_MODULES } from '../catalog/modules.js?v=20261203-hero-itch';
 
 const STORAGE_KEYS = {
   locale: 'moonsage_atelier_locale_v2',
@@ -382,6 +382,12 @@ function renderCardVisualStage(mod) {
   `;
 }
 
+function renderWebBackupAction(mod, className = 'card-btn-ghost') {
+  if (!mod.webBackupUrl) return '';
+  const label = getModuleLocaleData(mod).webBackupLabel || t('cardWebLaunch');
+  return `<a href="${escapeHtml(mod.webBackupUrl)}" target="_blank" rel="noopener noreferrer" class="${escapeHtml(className)}">${escapeHtml(label)}</a>`;
+}
+
 function renderPrimaryAction(mod, instanceKey = mod.id) {
   if (mod.kind === 'cli-script' && mod.cliCommand) {
     return `
@@ -403,7 +409,7 @@ function renderPrimaryAction(mod, instanceKey = mod.id) {
         data-umami-event-module="${escapeHtml(mod.id)}"
       >
         <span>✦</span>
-        <span>${escapeHtml(t('cardWebLaunch'))}</span>
+        <span>${escapeHtml(getModuleLocaleData(mod).webLaunchLabel || t('cardWebLaunch'))}</span>
       </a>
     `;
   }
@@ -521,6 +527,7 @@ function renderModuleCard(mod, instancePrefix = 'card', showPinnedBadge = false)
 
         <div class="action-cluster">
           ${orderedLeadActionsHtml}
+          ${renderWebBackupAction(mod)}
           <button type="button" class="card-btn-ghost" data-open-drawer="${escapeHtml(mod.id)}">
             <span>${escapeHtml(t('cardInspect'))}</span>
           </button>
@@ -811,9 +818,9 @@ function renderDrawer() {
       ? `<a href="${escapeHtml(matchedPkg.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 8px 14px; font-size: 13px;">↓ ${escapeHtml(matchedPkg.shortLabel || matchedPkg.label)}</a>`
       : '';
     const webHtml = mod.webPreviewUrl
-      ? `<a href="${escapeHtml(mod.webPreviewUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="padding: 8px 14px; font-size: 13px;">✦ ${escapeHtml(t('cardWebLaunch'))}</a>`
+      ? `<a href="${escapeHtml(mod.webPreviewUrl)}" target="_blank" rel="noopener noreferrer" class="btn ${mod.webBackupUrl ? 'btn-primary' : 'btn-secondary'}" style="padding: 8px 14px; font-size: 13px;">✦ ${escapeHtml(getModuleLocaleData(mod).webLaunchLabel || t('cardWebLaunch'))}</a>`
       : '';
-    quickActionsEl.innerHTML = `${dlHtml}${webHtml}`;
+    quickActionsEl.innerHTML = `${dlHtml}${webHtml}${renderWebBackupAction(mod, 'btn btn-secondary')}`;
   }
 
   document.querySelectorAll('[data-drawer-tab]').forEach((tabBtn) => {
