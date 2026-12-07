@@ -107,44 +107,44 @@ export const INITIAL_MODULES = [
     webPreviewUrl: 'https://jayson-sheyue.github.io/Leaflight/',
     mediaGallery: [
       {
-        type: 'image',
-        src: {
-          en: './assets/showcase/leaflight-slide1-en.png',
-          ja: './assets/showcase/leaflight-slide1-ja.png',
-          zh: './assets/showcase/leaflight-slide1-zh.png',
+        "type": "image",
+        "src": {
+          "en": "./assets/showcase/leaflight-v0131-slide1-en.png",
+          "ja": "./assets/showcase/leaflight-v0131-slide1-ja.png",
+          "zh": "./assets/showcase/leaflight-v0131-slide1-zh.png"
         },
-        label: {
-          en: 'I · Direct EPUB/TXT E-Book Import & No-Key Story Bookshelf',
-          ja: 'I · 手持ちの EPUB / TXT 電子書籍を直接インポート＆共有書庫',
-          zh: '壹 · 支持直接导入现成 EPUB / TXT 电子书当阅读器用 & 共享书池',
-        },
+        "label": {
+          "en": "I · Your bookshelf, in Rose",
+          "ja": "I · ローズ色の本棚から",
+          "zh": "壹 · 从蔷薇书架开始"
+        }
       },
       {
-        type: 'image',
-        src: {
-          en: './assets/showcase/leaflight-slide2-en.png',
-          ja: './assets/showcase/leaflight-slide2-ja.png',
-          zh: './assets/showcase/leaflight-slide2-zh.png',
+        "type": "image",
+        "src": {
+          "en": "./assets/showcase/leaflight-v0131-slide2-en.png",
+          "ja": "./assets/showcase/leaflight-v0131-slide2-ja.png",
+          "zh": "./assets/showcase/leaflight-v0131-slide2-zh.png"
         },
-        label: {
-          en: 'II · Tactile Graded Reader with Furigana & Chapter Bookmarks',
-          ja: 'II · ふりがな・しおり付きのレベル別読書リーダー',
-          zh: '贰 · 支持日语振假名与章节书签的拟真分级阅读器',
-        },
+        "label": {
+          "en": "II · Japanese readings, on desktop and Android",
+          "ja": "II · デスクトップとAndroidで、ふりがな読書",
+          "zh": "贰 · 桌面与 Android，带着假名读日文"
+        }
       },
       {
-        type: 'image',
-        src: {
-          en: './assets/showcase/leaflight-slide3-en.png',
-          ja: './assets/showcase/leaflight-slide3-ja.png',
-          zh: './assets/showcase/leaflight-slide3-zh.png',
+        "type": "image",
+        "src": {
+          "en": "./assets/showcase/leaflight-v0131-slide3-en.png",
+          "ja": "./assets/showcase/leaflight-v0131-slide3-ja.png",
+          "zh": "./assets/showcase/leaflight-v0131-slide3-zh.png"
         },
-        label: {
-          en: 'III · 184 Writing Prompts, IELTS Charts & 4D AI Coach',
-          ja: 'III · 184題の作文演習・図表描画と4次元AI添削コーチ',
-          zh: '叁 · 184 道英日写作题库、图表渲染与四维 AI 批改',
-        },
-      },
+        "label": {
+          "en": "III · Your model key, your writing practice",
+          "ja": "III · 手持ちのAPIキーで、創作と作文練習",
+          "zh": "叁 · 用已有的模型 Key，创作与练笔"
+        }
+      }
     ],
     downloads: {
       macos: [
@@ -173,165 +173,183 @@ export const INITIAL_MODULES = [
       ],
     },
     i18n: {
-      en: {
-        name: 'Leaflight · 叶光书房',
-        tagline: 'Make stories fit who you are right now — a standalone EPUB/TXT e-book reader, local-first English (CEFR A2–C1) & Japanese (JLPT N5–N1) fiction studio, and 4D writing coach.',
-        tags: ['macOS', 'Windows', 'Android Pad', 'EPUB Reader', 'CEFR A2–C1', 'JLPT N5–N1'],
-        highlights: [
-          'Direct EPUB & TXT Reader + Community Story Pool: import your own .epub / .txt e-books to use directly as a standalone tactile reader, or borrow preloaded English & Japanese novels — zero API key required',
-          '10 tactile paper & glass themes, 8 realistic 3D page-turn animations, and 24 Science × Fantasy learning units',
-          '184 original writing tasks (including visual IELTS charts & EJU prompts) with 4D qualitative AI feedback, stored locally in SQLite & Keychain',
+      "en": {
+        "name": "Leaflight · 叶光书房",
+        "tagline": "A quiet place to read English and Japanese: import TXT/EPUB books, create level-targeted stories with your own model key, and practice writing on desktop.",
+        "tags": [
+          "macOS / Windows",
+          "Android",
+          "TXT / EPUB",
+          "Optional AI",
+          "Japanese furigana"
         ],
-        setupSteps: [
-          {
-            title: '1 · Import EPUB or Read Key-Free',
-            detail: 'Download the macOS .dmg / Windows .exe / Android .apk to import your own .epub / .txt books directly as a standalone reader, or click "Open Web App" (portrait-ready on iPad).',
-          },
-          {
-            title: '2 · macOS First Launch Tip',
-            detail: 'If macOS blocks the unsigned app, click Done → System Settings → Privacy & Security → click "Open Anyway".',
-          },
-          {
-            title: '3 · Optional Gemini API Key',
-            detail: 'Reading imported EPUB/TXT books or the Community Story Pool is 100% key-free. Only paste a Google AI Studio key in Settings if you want AI story generation or essay review.',
-          },
+        "highlights": [
+          "Start reading without an API key. Import books or borrow community stories; Rose is the new default among ten textured reading themes.",
+          "Use Google AI Studio, Vertex AI Express, DeepSeek or OpenAI on desktop and Android, with a separate key and editable model ID for each service.",
+          "Fill missing Japanese readings while keeping the prose. Desktop also offers English/Japanese writing feedback and 24 curated science units."
         ],
-        usageGuide: [
+        "setupSteps": [
           {
-            badge: 'HOW TO USE 01',
-            title: 'Import Existing EPUB / TXT Books as a Standalone Reader (Or Borrow Preloaded Novels)',
-            bullets: [
-              'Use directly as an EPUB reader (No API Key): Click "Import TXT / EPUB" at the top right of the Bookshelf to load your own .epub or .txt e-books — automatic chapter parsing, cover extraction, and instant paper-like reading.',
-              'Borrow preloaded graded novels: Open "Community Pool" on the left sidebar to borrow ready-made English (CEFR A2–C1) and Japanese (JLPT N5–N1) novels offline without any API key.',
-              'Generate custom stories (Optional Key): Open "Write a Story", pick your level, genre, or a "Science × Fantasy" unit, and generate illustrated chapters with audio.',
-            ],
+            "title": "1 · Start with a book, without a key",
+            "detail": "Install desktop 0.13.1 or Android preview.12, then import TXT/EPUB or try the offline sample. The Web preview also supports local reading; it does not collect model keys or generate with AI."
           },
           {
-            badge: 'HOW TO USE 02',
-            title: 'Read Like a Real Paper Book with One-Click Furigana & Bookmarks',
-            bullets: [
-              'Toggle Japanese Furigana: When reading Japanese stories, click the top toolbar button to show or hide kana readings above kanji at any time.',
-              'Switch paper & page-turn styles: Pick from 10 warm paper / dark glass themes and 8 realistic page-flip animations (use ← / → arrow keys to turn pages).',
-              'Bookmarks & Science Notes: Drop bookmarks on any page, and expand the end-of-chapter Science Note to review key concepts and vocabulary.',
-            ],
+            "title": "2 · Add your own AI service when needed",
+            "detail": "Desktop: System settings → AI service. Android: Create story → AI settings. Choose the service that issued your key, enter a supported model ID and save. Connection tests and generation may incur API charges."
           },
           {
-            badge: 'HOW TO USE 03',
-            title: 'Practice 184 English & Japanese Writing Prompts with 4D AI Review',
-            bullets: [
-              'Pick a prompt with real charts: Open "My Writing" to practice 184 English (IELTS / General) and Japanese (EJU / JLPT) tasks, complete with rendered bar/line charts.',
-              'Auto-saved local drafts: Write in the left editor while checking prompt requirements and live word/character counts; all drafts save locally in SQLite.',
-              'Get 4D sentence-by-sentence feedback: Click "Submit for Review" to receive structured scoring and rewrites across Task Response, Coherence, Lexical Resource, and Grammar.',
-            ],
-          },
+            "title": "3 · Keep your library when updating",
+            "detail": "Export a backup, save drafts and wait for tasks before replacing the installed app. Keep its data directory. macOS downloads are ad-hoc signed and not notarized; consult the repository installation guide if blocked."
+          }
         ],
+        "usageGuide": [
+          {
+            "badge": "READ 01",
+            "title": "Bring a book and settle into Rose",
+            "bullets": [
+              "Import TXT/EPUB novels, or download a community story and read it offline. Imported text and available readings are retained; original images and page design are not reproduced.",
+              "Choose from ten themes with paper grain and gradients, plus eight animated page effects or an off option. Adjust font, spacing and width; bookmark a passage and resume your place.",
+              "For an original story, choose English CEFR A2–C1 or Japanese JLPT N5–N1, a genre and a chapter length. Review the sample and outline before saving chapters. Levels are learning targets, not certified ratings."
+            ]
+          },
+          {
+            "badge": "READ 02",
+            "title": "Read Japanese with fewer missing readings",
+            "bullets": [
+              "Japanese generation requests furigana for all kanji in titles and prose. Missing readings trigger at most one extra request per preview or chapter; it may be billed. A coverage check does not guarantee correct pronunciation.",
+              "Repair an existing passage only when readings are missing. Desktop offers “Complete readings for this passage”; Android offers the repair action in Contents & bookmarks. Failed completion keeps the valid text and readings.",
+              "Show or hide readings while reading. Move books between desktop and Android with export/import; progress does not sync automatically. Android supports reading and story creation, while writing review and science notebooks are desktop features."
+            ]
+          },
+          {
+            "badge": "CREATE 03",
+            "title": "Choose your model, then write in your own words",
+            "bullets": [
+              "Google AI Studio, Vertex AI Express, DeepSeek and OpenAI keep independent keys and model IDs. Test the unsaved form before saving if desired. Services do not switch automatically, and retries use your current saved settings.",
+              "On desktop, keep English/Japanese drafts, use task materials and receive qualitative feedback on grammar, vocabulary, logic and fluency. Save a reference revision as a new draft to keep your original. The 24 science units add separate local reference notes.",
+              "Reading stays local and works offline after saving. Generation and reviews send relevant text to the selected service. Keys use the OS credential facility or Android Keystore and are excluded from backups; library backup files are not encrypted by default."
+            ]
+          }
+        ]
       },
-      ja: {
-        name: 'Leaflight · 葉光書房',
-        tagline: '今のあなたにぴったりの物語を —— 手持ちの EPUB / TXT をそのまま読める電子書籍リーダー、英日レベル別小説工房（CEFR A2–C1 / JLPT N5–N1）、4次元AI作文コーチ。',
-        tags: ['macOS', 'Windows', 'Android Pad', 'EPUBリーダー', 'CEFR A2–C1', 'JLPT N5–N1'],
-        highlights: [
-          'EPUB / TXT 直接インポート＆共有ストーリープール：手持ちの .epub / .txt 電子書籍を読み込んでそのまま高機能リーダーとして使えるほか、英語・日本語（ふりがな付き）の既存小説もAPIキー不要で即読書',
-          '10種類の紙質・ガラステーマ、8種類のページめくりアニメーション、24の「科学×ファンタジー」学習ユニット',
-          '184問の英日ライティング課題（IELTS図表・EJU対応）と4次元AI添削、データは端末内SQLiteとKeychainに安全保存',
+      "ja": {
+        "name": "Leaflight · 葉光書房",
+        "tagline": "英語と日本語を、自分のペースで。TXT/EPUBを読み、手持ちのモデルAPIキーでレベル別の物語を作り、デスクトップで作文を練習する小さな書房です。",
+        "tags": [
+          "macOS / Windows",
+          "Android",
+          "TXT / EPUB",
+          "AIは任意",
+          "ふりがな"
         ],
-        setupSteps: [
-          {
-            title: '1 · EPUB読書もWeb試遊もキー不要',
-            detail: 'macOS (.dmg) / Windows (.exe) / Android (.apk) 版で手持ちの .epub / .txt 本を直接読めるほか、「Web版を開く」（iPad縦画面対応）からすぐ試読できます。',
-          },
-          {
-            title: '2 · macOS 初回起動時の許可',
-            detail: '初回起動時に警告が出た場合は「完了」を押し、「システム設定 → プライバシーとセキュリティ → このまま開く」をクリックしてください。',
-          },
-          {
-            title: '3 · AIキーは新規生成時のみ（任意）',
-            detail: '手持ちのEPUB/TXT読書や共有プールの利用はキー不要です。新規小説生成やAI添削を使う場合のみ Google AI Studio キーを設定に入力します。',
-          },
+        "highlights": [
+          "読書はAPIキー不要。手持ちの本や共有作品を読み、ローズを初期テーマとする10種類の紙目・グラデーションを楽しめます。",
+          "デスクトップとAndroidでGoogle AI Studio、Vertex AI Express、DeepSeek、OpenAIに対応。キーとモデルIDはサービスごとに設定できます。",
+          "本文を残したまま日本語の読みを補完。デスクトップには英日作文のフィードバックと24の科学学習単元もあります。"
         ],
-        usageGuide: [
+        "setupSteps": [
           {
-            badge: '使い方 01',
-            title: '手持ちの EPUB / TXT 電子書籍を直接インポートしてそのまま読書器として使う',
-            bullets: [
-              '既存の EPUB 電子書籍リーダーとして即利用（キー不要）：本棚右上の「TXT / EPUB を読み込む」から手持ちの .epub / .txt 本を入れるだけで、自動章分け＆擬似ページめくりリーダーとしてそのまま使えます。',
-              '共有ストーリープールから借りる（キー不要）：左メニュー「共有ストーリープール」から、英語（CEFR A2–C1）・日本語（JLPT N5–N1）の完成小説を借りてオフライン読書できます。',
-              '自分専用の連載を生成（任意）：「物語を書く」でレベルやジャンル、「科学×ファンタジー」単元を選ぶと、音声付きの章を自動生成できます。',
-            ],
+            "title": "1 · キーなしで、一冊から始める",
+            "detail": "デスクトップ0.13.1またはAndroid preview.12でTXT/EPUBを読み込むか、オフラインの見本を試してください。Web版でもローカル読書ができますが、モデルキーの入力やAI生成には対応しません。"
           },
           {
-            badge: '使い方 02',
-            title: '紙の本のようにめくり、ふりがな表示やしおりを自在に切り替え',
-            bullets: [
-              'ふりがなON/OFF：日本語の物語では、上部ツールバーから漢字のふりがな（ルビ）をワンクリックで表示・非表示にできます。',
-              '紙質テーマ＆めくり演出：目に優しい10種類の紙・暗色テーマと、8種類のリアルなページめくり効果（← / → キー対応）を選べます。',
-              'しおり＆科学ノート：好きなページにしおりを挟めるほか、章末の「科学ノート」で物語に登場した知識や語彙を復習できます。',
-            ],
+            "title": "2 · 必要になったら、手持ちのAIを設定",
+            "detail": "デスクトップは「システム設定 → AIサービス」、Androidは「物語作成 → AI設定」へ。キーを発行したサービスと利用可能なモデルIDを選んで保存します。接続テストや生成にはAPI料金がかかる場合があります。"
           },
           {
-            badge: '使い方 03',
-            title: '図表付きの英日ライティング184題を書き、4次元AI添削を受ける',
-            bullets: [
-              '図表付き課題を選ぶ：左メニュー「マイライティング」から英語（IELTS等）・日本語（EJU/JLPT）の計184題を選択。グラフ課題も鮮明に表示されます。',
-              '下書きを自動保存：文字数カウントと課題条件を確認しながら執筆でき、複数の下書き版が端末内SQLiteに自動保存されます。',
-              '4次元で1文ずつ添削：書き終えたら「添削を提出」をクリック。課題達成度・一貫性・語彙・文法の4軸で具体的な改善案が返ってきます。',
-            ],
-          },
+            "title": "3 · 更新時も、本と設定を引き継ぐ",
+            "detail": "バックアップを書き出し、下書きの保存とタスク終了を確認してからアプリを置き換えます。データフォルダーは残してください。macOS版はad-hoc署名でApple公証がないため、起動が制限された場合はリポジトリの導入手順を確認してください。"
+          }
         ],
+        "usageGuide": [
+          {
+            "badge": "読書 01",
+            "title": "手持ちの本を、ローズ色の書房へ",
+            "bullets": [
+              "TXT/EPUB小説を読み込むか、共有作品をダウンロードしてオフラインで読みます。本文と利用可能な読み情報を保持し、元の画像や紙面レイアウトは再現しません。",
+              "10テーマの紙目・グラデーションと、8種類のページ演出または演出なしを選択できます。字体・行間・幅を調整し、しおりと読書位置を保存できます。",
+              "オリジナル作品は英語CEFR A2–C1／日本語JLPT N5–N1、ジャンル、章の長さを指定し、見本と構成を確認してから保存します。レベルは学習目標であり、公式な難易度認定ではありません。"
+            ]
+          },
+          {
+            "badge": "読書 02",
+            "title": "読みの抜けを補いながら、日本語を読む",
+            "bullets": [
+              "日本語生成では題名と本文の全漢字に読みを要求します。不足があれば見本・章ごとに最大1回追加で補完します。追加料金が発生する場合があり、網羅性の確認は読みの正確さを保証しません。",
+              "既存の文章も、読みが不足している場合に補完できます。デスクトップは現在の章・試読の読み補完、Androidは「目次・しおり」内の補完を使います。補完が失敗しても、有効な本文と読みは残ります。",
+              "ふりがなの表示を切り替えながら読めます。デスクトップとAndroidの本は書き出し・読み込みで移せますが、進捗の自動同期はありません。Androidは読書と物語作成に対応し、作文添削と科学ノートはデスクトップ機能です。"
+            ]
+          },
+          {
+            "badge": "創作 03",
+            "title": "モデルを選び、自分の言葉で書く",
+            "bullets": [
+              "Google AI Studio、Vertex AI Express、DeepSeek、OpenAIのキーとモデルIDを個別に保持します。保存前の接続テストも可能です。サービスは自動で切り替わらず、再試行には現在の保存設定を使います。",
+              "デスクトップでは英日作文の下書き、課題資料、文法・語彙・論理・流暢さの定性的な助言を利用できます。参考改稿を別の下書きとして保存し、原文を残せます。24の科学単元には独立した参考ノートがあります。",
+              "保存後の読書は端末内でオフライン利用できます。生成・添削時は関連する文章を選択サービスへ送信します。キーはOSの資格情報機能またはAndroid Keystoreで保護し、バックアップには含めません。読書バックアップは標準では暗号化されません。"
+            ]
+          }
+        ]
       },
-      zh: {
-        name: 'Leaflight · 叶光书房',
-        tagline: '让故事适合此刻的你 —— 支持直接导入现成 EPUB / TXT 电子书当拟真翻页阅读器使用，同时内置英日分级小说工坊（CEFR A2–C1 / JLPT N5–N1）与四维 AI 写作教练。',
-        tags: ['macOS', 'Windows', 'Android 平板', '直导 EPUB 阅读器', 'CEFR A2–C1', 'JLPT N5–N1'],
-        highlights: [
-          '直接导入 EPUB / TXT 电子书 + 内置共享书池：支持直接导入现成的 .epub / .txt 电子书当作高颜值拟真翻页阅读器使用，或免配 API Key 直接借阅内置英日分级小说',
-          '10 套温润纸感与深海毛玻璃主题、8 种拟真翻页动效，独创 24 个「科学 × 奇幻」跨学科伴学单元与章节科学手记',
-          '内置 184 道英日写作练习（含 IELTS 真实可视化图表与 EJU 题型）及四维 AI 批改，数据与密钥通过本地 SQLite + Keychain 加密保存',
+      "zh": {
+        "name": "Leaflight · 叶光书房",
+        "tagline": "把英文和日文读成自己的节奏：导入 TXT/EPUB，用已有的模型 API 创作分级小说，再在桌面上练习写作。",
+        "tags": [
+          "macOS / Windows",
+          "Android",
+          "TXT / EPUB",
+          "AI 按需使用",
+          "日语振假名"
         ],
-        setupSteps: [
-          {
-            title: '① 直接导 EPUB 当阅读器 / 打开即读',
-            detail: '支持 macOS (.dmg) / Windows (.exe) / Android (.apk) 客户端直接导入现成 .epub / .txt 电子书当阅读器用；iPad 或不想装软件可直接点「打开网页版」（已适配竖屏）。',
-          },
-          {
-            title: '② macOS 首次打开提示',
-            detail: '首次打开若提示未验证开发者，点「完成」，去「系统设置 → 隐私与安全性」底部点「仍要打开」即可。',
-          },
-          {
-            title: '③ 按需填 Key（可选）',
-            detail: '导入本地 EPUB/TXT 电子书与读「共享书池」完全免 Key；仅在生成新连载或用 AI 批改作文时，去设置粘贴免费 Google AI Studio Key。',
-          },
+        "highlights": [
+          "不配 Key 也能读。导入自己的书，或借阅共享作品；十套纸纹渐变主题，新用户默认蔷薇。",
+          "桌面与 Android 均支持 Google AI Studio、Vertex AI Express、DeepSeek、OpenAI，分别保存 Key，自主填写模型 ID。",
+          "保留正文，补齐遗漏的日语注音。桌面另有英日写作反馈与 24 个科学学习单元。"
         ],
-        usageGuide: [
+        "setupSteps": [
           {
-            badge: '用法 01',
-            title: '直接导入现成 EPUB / TXT 电子书当阅读器用，或免 Key 借阅内置小说',
-            bullets: [
-              '直接当作现成 EPUB 阅读器使用（免配 Key）：点书架右上角「导入 TXT / EPUB」，把你手头现成的 .epub 或 .txt 电子书拖进来，自动拆好章节目录，直接享受 10 套纸张主题与拟真翻页。',
-              '直接借阅内置分级小说（免配 Key）：点左侧「共享书池」，无需任何 API Key 即可按英语（A2–C1）或日语（N5–N1）借阅现成小说，下载后断网也能读。',
-              '按需定制专属连载（可选配 Key）：点左侧「写故事」，选好外语水平、小说流派或「科学 × 奇幻」主题单元，一键生成带朗读音频的专属章节。',
-            ],
+            "title": "① 从一本书开始，不必先配 Key",
+            "detail": "安装桌面 0.13.1 或 Android preview.12，导入 TXT/EPUB，或先体验离线示例。网页版也能本地阅读，但不收集模型 Key，也不提供 AI 生成。"
           },
           {
-            badge: '用法 02',
-            title: '像翻纸质书一样沉浸阅读，随时开关日语假名与书签',
-            bullets: [
-              '一键开关日语注音：读日语小说时，点阅读器顶部工具栏即可随时开启或隐藏汉字上方的振假名（Furigana）注音。',
-              '换纸张主题与翻页手感：右上角可切换 10 套暖纸/深色毛玻璃主题，以及 8 种仿真翻页动效（支持键盘 ← → 方向键翻页）。',
-              '随手夹书签与看手记：右上角可一键添加书签；读完每章还可展开底部「科学手记」，对照故事里的核心词汇与科普彩蛋。',
-            ],
+            "title": "② 需要创作时，再接入已有的 AI",
+            "detail": "桌面进入「系统设置 → AI 服务」，Android 进入「创作 → AI 设置」。选择签发 Key 的服务，填写可用的模型 ID 后保存。连接测试与生成均可能产生 API 费用。"
           },
           {
-            badge: '用法 03',
-            title: '刷 184 道英日写作题（含可视化图表），看四维逐句批改',
-            bullets: [
-              '选题开写（含真题图表）：点左侧「我的写作」，从 184 道英语（IELTS 图表/议论文）与日语（EJU/JLPT）题目中任选一道，内置高清柱状图与折线图。',
-              '多版本草稿自动保存：在左侧编辑器写作，实时查看字数统计与审题要点，所有历史草稿自动保存在本机 SQLite。',
-              '获取四维 AI 逐句批改：写完点右上角「提交批改」，AI 会从任务完成度、连贯衔接、词汇丰富度、语法准确性四维打分并给出逐句修改建议。',
-            ],
-          },
+            "title": "③ 升级时，把书库和设置留下",
+            "detail": "先导出备份，保存草稿并等待任务结束，再覆盖替换应用，保留原数据目录。macOS 版采用 ad-hoc 签名、未经 Apple 公证；如被系统阻止，请参照仓库安装说明。"
+          }
         ],
-      },
+        "usageGuide": [
+          {
+            "badge": "阅读 01",
+            "title": "把手头的书，放进蔷薇书房",
+            "bullets": [
+              "导入 TXT/EPUB 小说，或下载共享作品后离线阅读。保留正文与已有注音；不复刻原书图片和复杂排版。",
+              "在十套纸纹、渐变主题中选择阅读底色，搭配八种翻页动效或关闭动效。调整字体、行距和宽度，夹上书签，接着上次的位置读。",
+              "想读自己的故事时，选择英语 CEFR A2–C1 或日语 JLPT N5–N1、流派与篇章长度，先看试读和大纲，再逐章或连续保存。分级是学习目标，不是官方难度认证。"
+            ]
+          },
+          {
+            "badge": "阅读 02",
+            "title": "带着假名读日文，把遗漏补上",
+            "bullets": [
+              "日语生成会要求标题和正文中的全部汉字提供注音；若有遗漏，每份试读或章节最多再补全一次。追加调用可能收费，覆盖完整也不代表读音一定正确。",
+              "已有文章也能修补：桌面使用「补全当前篇章注音」，Android 在「目录与书签」中操作。仅在存在遗漏时提供修补入口；失败时保留有效正文和已有注音。",
+              "阅读时可开关注音显示。桌面和平板通过导出、导入转移小说，进度暂不自动同步；Android 支持阅读与故事创作，写作评审和科学手记属于桌面功能。"
+            ]
+          },
+          {
+            "badge": "创作 03",
+            "title": "选自己的模型，再用自己的话写作",
+            "bullets": [
+              "Google AI Studio、Vertex AI Express、DeepSeek、OpenAI 的 Key 与模型 ID 独立保存，可测试未保存的表单。服务不会自动切换；明确重试时使用当前保存的设置。",
+              "桌面可保存英日写作草稿、查看题目资料，并获得语法、词汇、逻辑、流畅度的定性反馈。参考改稿可另存为新草稿，保留原文；24 个科学单元另有独立参考手记。",
+              "保存后的阅读可在本机离线进行；生成与评审会把相关文本发送给所选服务。Key 由系统凭据设施或 Android Keystore 保护，不进入备份；书库备份文件默认不加密。"
+            ]
+          }
+        ]
+      }
     },
   },
   {

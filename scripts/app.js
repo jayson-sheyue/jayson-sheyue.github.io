@@ -1,5 +1,5 @@
-import { SUPPORTED_LOCALES, UI_STRINGS } from '../catalog/i18n.js?v=20261128a';
-import { STUDIO_PROFILE, CATALOG_CATEGORIES, INITIAL_MODULES } from '../catalog/modules.js?v=20261203-hero-itch';
+import { SUPPORTED_LOCALES, UI_STRINGS } from '../catalog/i18n.js?v=20261207-editorial-b';
+import { STUDIO_PROFILE, CATALOG_CATEGORIES, INITIAL_MODULES } from '../catalog/modules.js?v=20261207-editorial-b';
 
 const STORAGE_KEYS = {
   locale: 'moonsage_atelier_locale_v2',
@@ -201,12 +201,12 @@ function renderHeroEasel() {
   container.innerHTML = modules
     .map((mod, idx) => {
       const loc = getModuleLocaleData(mod);
-      const firstSlide = getSlideSrc(mod.mediaGallery && mod.mediaGallery[0]);
+      const firstSlide = mod.id === 'leaflight' ? `./assets/editorial/leaflight-cover-${state.locale}.webp` : getSlideSrc(mod.mediaGallery && mod.mediaGallery[0]);
       return `
         <img
           src="${escapeHtml(firstSlide)}"
           alt="${escapeHtml(loc.name)}"
-          class="hero-slide-img ${idx === state.heroSlideIndex ? 'is-active' : ''}"
+          class="hero-slide-img ${idx === state.heroSlideIndex ? 'is-active' : ''} ${mod.id === 'leaflight' ? 'editorial-cover-raw' : ''}"
           data-hero-slide="${idx}"
           data-hero-module="${escapeHtml(mod.id)}"
           style="cursor: pointer;"
@@ -1065,16 +1065,7 @@ function bindEvents() {
     });
   }
 
-  // Auto-advance Hero easel & Curio cabinet carousels
-  setInterval(() => {
-    setHeroSlide(state.heroSlideIndex + 1);
-    getAllModules().forEach((mod) => {
-      if (Array.isArray(mod.mediaGallery) && mod.mediaGallery.length > 1) {
-        const cur = state.cardSlideIndices[mod.id] || 0;
-        updateSingleCardSlide(mod.id, cur + 1);
-      }
-    });
-  }, 4400);
+  // Editorial pages stay still; visitors choose the next image.
 
   // Locale switcher
   document.querySelectorAll('[data-locale-btn]').forEach((btn) => {
