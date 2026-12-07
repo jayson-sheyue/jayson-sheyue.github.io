@@ -1,30 +1,72 @@
-# 个人数字器物与工具工坊 (`personal-site`)
+# 枕月仙人的妙妙屋 · 独立造物，杂志式呈现
 
 [English](./README.md) | [日本語](./README.ja.md) | [中文](./README.zh-CN.md)
 
-基于零构建原生 ES Modules 打造的 **模块化个人产品矩阵与工具母体框架**。告别生硬的代码仓库文件树，用多层次的 Bento Grid（便当盒网格）统一承载桌面软件、Web 小工具、CLI 脚本与实验作品——让普通用户一键直下各系统安装包（`.dmg` / `.zip` / `.exe`）或在线试玩，让开发者无缝跳转 GitHub 深究源码。
+[进入妙妙屋](https://jayson-sheyue.github.io/?lang=zh)
 
-## 核心特性
+一份独立开源软件与趣味实验的个人作品集，以时尚艺术杂志的方式呈现。自 2026-12-07 起，默认采用大幅 **WONDER HOUSE.** 刊头、米白与炭黑基底、钴蓝结构色、克制的酸橙色标记、衬线标题与充分留白。
 
-- **自适应便当盒网格（Adaptive Bento Grid）**：支持 `featured`（双列旗舰大卡）、`standard`（单列标准卡）、`compact`（紧凑横条卡）三种跨度自由混排，后续无论加入什么类型的小工具都绝不违和。
-- **双轨分流转化栏（Dual-Track CTA）**：
-  - **普通用户直达通道**：自动识别访客操作系统（macOS / Windows），主按钮直接高亮对应系统的安装包直链，并提供全平台下拉菜单、Web 在线打开或一键复制终端命令。
-  - **极客深究通道**：右侧保留清晰的 GitHub 仓库与 Releases 入口。
-- **三层沉浸式详情抽屉**：点击任意卡片的「多维详情与配置」，即可在抽屉中切换查看「实机预览与亮点」、「1 分钟上手指引」与「各平台安装包 & 源码」。
-- **内置「+ 模块沙盒预览」生成器**：可直接在网页表单中填入新工具名称、形态、跨度与下载链接，实时注入当前页面网格预览效果，并一键复制生成的 JS 配置代码粘贴进 `catalog/modules.js`。
-- **英 / 日 / 中三语切换（首次访问默认英文）与深浅双主题（纸感浅色 / 暗夜模式）**：用户的语言与主题偏好自动持久化保存在本地。
+## 当前功能
 
-## 本地启动与预览
+- 手动切换的封面、编辑选集、作品索引与制作手记。桌面双列画廊，手机单列阅读。
+- 按系统提供安装入口，支持平台筛选、搜索、分类展开，以及各产品已有的网页版和源码链接。
+- 两个页签的详情抽屉：**图文说明**与**安装包与源码**；支持图片灯箱放大。
+- 中日英三语、浅深双主题。语言按 URL `lang` → 已保存偏好 → 浏览器语言 → 中文兜底选择；初始为浅色，偏好保存在 `localStorage`。
+- 纯静态 HTML、CSS 与原生 ES Modules，无前端构建步骤。产品在代码中注册，公开页面没有管理面板或「模块沙盒」入口。
 
-在 `personal-site` 目录下启动任意静态服务器即可运行（无需 `npm install` 或打包）：
+## 视觉约定
 
-```bash
-cd /Users/apple/Desktop/brandbuilding/personal-site
-python3 -m http.server 4173
+当前视觉由 [styles/editorial.css](./styles/editorial.css) 负责，必须在兼容基础样式 [styles/main.css](./styles/main.css) **之后**加载；修改 [index.html](./index.html) 时保留这一顺序。
+
+| 角色 | 浅色 | 深色 |
+| --- | --- | --- |
+| 画布 | `#F3F2EE` | `#181B19` |
+| 文字 | `#171817` | `#F1F2EA` |
+| 钴蓝结构色 | `#2548D8` | `#2548D8` |
+| 酸橙点睛色 | `#D6F36A` | `#D6F36A` |
+
+使用平整表面、细分隔线、明确的操作层级与可读的文字对比。旧羊皮纸、水彩、手绘双描边和画架装饰已退出默认规范，勿将基础 CSS 中的历史装饰重新复制到新组件，也不要恢复封面自动轮播。已有产品图中的旧框可保留，直到用户明确要求更新该产品素材。
+
+## 文件与产品更新
+
+| 文件 / 目录 | 职责 |
+| --- | --- |
+| `index.html`、`scripts/app.js` | 页面结构、封面、筛选、详情抽屉与灯箱 |
+| `catalog/i18n.js` | `en` / `ja` / `zh` 全局文案 |
+| `catalog/modules.js` | `INITIAL_MODULES`、分类与产品资料 |
+| `styles/editorial.css` | 基础 CSS 之后的杂志视觉层 |
+| `assets/showcase/` | 产品画廊，通常为 2400 × 1500 PNG（16:10） |
+| `assets/editorial/` | 干净的封面截图 |
+
+新增产品时编辑 [catalog/modules.js](./catalog/modules.js) 中的 `INITIAL_MODULES`，设置唯一 `id`、已有 `category`、`span: 'standard'`、平台与下载资料以及三语 `i18n`；按需设置 `pinned` / `pinnedRank`。画廊配置如下：
+
+```js
+mediaGallery: [{
+  type: 'image',
+  src: {
+    en: './assets/showcase/mytool-slide1-en.png',
+    ja: './assets/showcase/mytool-slide1-ja.png',
+    zh: './assets/showcase/mytool-slide1-zh.png',
+  },
+  label: { en: 'Main view', ja: 'メイン画面', zh: '主界面' },
+}],
 ```
 
-然后在浏览器访问 `http://localhost:4173`。
+截图须使用对应语言的真实应用界面。默认采用中性平面衬底，完整保留截图、不拉伸、不裁掉控件，标题与说明由 HTML 渲染。维护技能中的 `frame_showcase_plate.py` 默认输出新版杂志展板，支持单图或双图。Leaflight 新主图以**蔷薇**主题为主；其他产品保持自身界面配色。功能、平台、本地保存与外部请求等描述须与实际能力一致。
 
-## 如何接入新工具模块
+## 预览与发布
 
-打开 [catalog/modules.js](file:///Users/apple/Desktop/brandbuilding/personal-site/catalog/modules.js)，在 `INITIAL_MODULES` 数组中新增一个声明对象（或者直接在网页右上角点击 **「+ 模块沙盒预览」** 可视化生成代码并复制粘贴）。
+在小站目录中运行：
+
+```bash
+python3 -m http.server 4173 --bind 127.0.0.1
+node --check catalog/modules.js
+node --check catalog/i18n.js
+node --check scripts/app.js
+```
+
+预览[中文](http://localhost:4173/?lang=zh)、[日本語](http://localhost:4173/?lang=ja)与[English](http://localhost:4173/?lang=en)。视觉改动需检查桌面与手机、浅深主题、图片加载、键盘焦点、对比度、筛选搜索、分类展开、抽屉、灯箱与下载菜单；窄屏刊头应完整显示，并尊重减少动态效果偏好。
+
+只发布本地验收后明确获批的版本与范围。在当前线上仓库的独立副本中应用获批文件或字段，保留其他草稿。文案、图片或文档更新不会自动授权同步安装包或修改其他产品；要求链接不变时，应与线上基线逐项比较全部安装包与版本字段。旧全量镜像发布脚本还会同步 Release，不适合此类限定范围的更新。
+
+推送后确认 GitHub Pages 构建的是目标提交，且变更后的线上文件与验收产物一致；仅有 HTTP 200 不代表新版已上线。

@@ -1,5 +1,5 @@
 import { SUPPORTED_LOCALES, UI_STRINGS } from '../catalog/i18n.js?v=20261207-editorial-b';
-import { STUDIO_PROFILE, CATALOG_CATEGORIES, INITIAL_MODULES } from '../catalog/modules.js?v=20261207-editorial-b';
+import { STUDIO_PROFILE, CATALOG_CATEGORIES, INITIAL_MODULES } from '../catalog/modules.js?v=20261207-editorial-plates1';
 
 const STORAGE_KEYS = {
   locale: 'moonsage_atelier_locale_v2',

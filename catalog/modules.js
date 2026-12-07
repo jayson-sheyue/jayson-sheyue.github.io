@@ -109,9 +109,9 @@ export const INITIAL_MODULES = [
       {
         "type": "image",
         "src": {
-          "en": "./assets/showcase/leaflight-v0131-slide1-en.png",
-          "ja": "./assets/showcase/leaflight-v0131-slide1-ja.png",
-          "zh": "./assets/showcase/leaflight-v0131-slide1-zh.png"
+          "en": "./assets/showcase/editorial-leaflight-slide1-en.png",
+          "ja": "./assets/showcase/editorial-leaflight-slide1-ja.png",
+          "zh": "./assets/showcase/editorial-leaflight-slide1-zh.png"
         },
         "label": {
           "en": "I · Your bookshelf, in Rose",
@@ -122,9 +122,9 @@ export const INITIAL_MODULES = [
       {
         "type": "image",
         "src": {
-          "en": "./assets/showcase/leaflight-v0131-slide2-en.png",
-          "ja": "./assets/showcase/leaflight-v0131-slide2-ja.png",
-          "zh": "./assets/showcase/leaflight-v0131-slide2-zh.png"
+          "en": "./assets/showcase/editorial-leaflight-slide2-en.png",
+          "ja": "./assets/showcase/editorial-leaflight-slide2-ja.png",
+          "zh": "./assets/showcase/editorial-leaflight-slide2-zh.png"
         },
         "label": {
           "en": "II · Japanese readings, on desktop and Android",
@@ -135,9 +135,9 @@ export const INITIAL_MODULES = [
       {
         "type": "image",
         "src": {
-          "en": "./assets/showcase/leaflight-v0131-slide3-en.png",
-          "ja": "./assets/showcase/leaflight-v0131-slide3-ja.png",
-          "zh": "./assets/showcase/leaflight-v0131-slide3-zh.png"
+          "en": "./assets/showcase/editorial-leaflight-slide3-en.png",
+          "ja": "./assets/showcase/editorial-leaflight-slide3-ja.png",
+          "zh": "./assets/showcase/editorial-leaflight-slide3-zh.png"
         },
         "label": {
           "en": "III · Your model key, your writing practice",
@@ -372,9 +372,9 @@ export const INITIAL_MODULES = [
       {
         type: 'image',
         src: {
-          en: './assets/showcase/fuci-slide1-en.png',
-          ja: './assets/showcase/fuci-slide1-ja.png',
-          zh: './assets/showcase/fuci-slide1-zh.png',
+          "en": "./assets/showcase/editorial-fuci-slide1-en.png",
+          "ja": "./assets/showcase/editorial-fuci-slide1-ja.png",
+          "zh": "./assets/showcase/editorial-fuci-slide1-zh.png"
         },
         label: {
           en: 'I · English & Japanese Word Cards with Inflections & Furigana',
@@ -385,9 +385,9 @@ export const INITIAL_MODULES = [
       {
         type: 'image',
         src: {
-          en: './assets/showcase/fuci-slide2-en.png',
-          ja: './assets/showcase/fuci-slide2-ja.png',
-          zh: './assets/showcase/fuci-slide2-zh.png',
+          "en": "./assets/showcase/editorial-fuci-slide2-en.png",
+          "ja": "./assets/showcase/editorial-fuci-slide2-ja.png",
+          "zh": "./assets/showcase/editorial-fuci-slide2-zh.png"
         },
         label: {
           en: 'II · Context-Aware Sentence Phrasing & Trilingual UI',
@@ -398,9 +398,9 @@ export const INITIAL_MODULES = [
       {
         type: 'image',
         src: {
-          en: './assets/showcase/fuci-slide3-en.png',
-          ja: './assets/showcase/fuci-slide3-ja.png',
-          zh: './assets/showcase/fuci-slide3-zh.png',
+          "en": "./assets/showcase/editorial-fuci-slide3-en.png",
+          "ja": "./assets/showcase/editorial-fuci-slide3-ja.png",
+          "zh": "./assets/showcase/editorial-fuci-slide3-zh.png"
         },
         label: {
           en: 'III · Double-Click to Collapse into Floating Orb, 7 Themes & 1-Min Setup',
@@ -614,9 +614,9 @@ export const INITIAL_MODULES = [
       {
         type: 'image',
         src: {
-          en: './assets/showcase/diyfm-slide1-en.png',
-          ja: './assets/showcase/diyfm-slide1-ja.png',
-          zh: './assets/showcase/diyfm-slide1-zh.png',
+          "en": "./assets/showcase/editorial-diyfm-slide1-en.png",
+          "ja": "./assets/showcase/editorial-diyfm-slide1-ja.png",
+          "zh": "./assets/showcase/editorial-diyfm-slide1-zh.png"
         },
         label: {
           en: 'I · Listen to a Fictional Letter in English or Japanese · Earlier interface',
@@ -627,9 +627,9 @@ export const INITIAL_MODULES = [
       {
         type: 'image',
         src: {
-          en: './assets/showcase/diyfm-slide2-en.png',
-          ja: './assets/showcase/diyfm-slide2-ja.png',
-          zh: './assets/showcase/diyfm-slide2-zh.png',
+          "en": "./assets/showcase/editorial-diyfm-slide2-en.png",
+          "ja": "./assets/showcase/editorial-diyfm-slide2-ja.png",
+          "zh": "./assets/showcase/editorial-diyfm-slide2-zh.png"
         },
         label: {
           en: 'II · Previewable Two-Host Voices & Lyria Background Music · Earlier interface',
@@ -640,9 +640,9 @@ export const INITIAL_MODULES = [
       {
         type: 'image',
         src: {
-          en: './assets/showcase/diyfm-slide3-en.png',
-          ja: './assets/showcase/diyfm-slide3-ja.png',
-          zh: './assets/showcase/diyfm-slide3-zh.png',
+          "en": "./assets/showcase/editorial-diyfm-slide3-en.png",
+          "ja": "./assets/showcase/editorial-diyfm-slide3-ja.png",
+          "zh": "./assets/showcase/editorial-diyfm-slide3-zh.png"
         },
         label: {
           en: 'III · Channel Packages & Local Listening · Earlier interface',
@@ -885,9 +885,9 @@ export const INITIAL_MODULES = [
       {
         type: 'image',
         src: {
-          en: './assets/showcase/pintool-slide1-en.png',
-          ja: './assets/showcase/pintool-slide1-ja.png',
-          zh: './assets/showcase/pintool-slide1-zh.png',
+          "en": "./assets/showcase/editorial-pintool-slide1-en.png",
+          "ja": "./assets/showcase/editorial-pintool-slide1-ja.png",
+          "zh": "./assets/showcase/editorial-pintool-slide1-zh.png"
         },
         label: {
           en: 'I · Pin Any Screen Region Always-on-Top Without Switching Windows',
@@ -898,9 +898,9 @@ export const INITIAL_MODULES = [
       {
         type: 'image',
         src: {
-          en: './assets/showcase/pintool-slide2-en.png',
-          ja: './assets/showcase/pintool-slide2-ja.png',
-          zh: './assets/showcase/pintool-slide2-zh.png',
+          "en": "./assets/showcase/editorial-pintool-slide2-en.png",
+          "ja": "./assets/showcase/editorial-pintool-slide2-ja.png",
+          "zh": "./assets/showcase/editorial-pintool-slide2-zh.png"
         },
         label: {
           en: 'II · Text-Aligned Manual-Scroll Long Screenshot (⌃⌥S)',
@@ -911,9 +911,9 @@ export const INITIAL_MODULES = [
       {
         type: 'image',
         src: {
-          en: './assets/showcase/pintool-slide3-en.png',
-          ja: './assets/showcase/pintool-slide3-ja.png',
-          zh: './assets/showcase/pintool-slide3-zh.png',
+          "en": "./assets/showcase/editorial-pintool-slide3-en.png",
+          "ja": "./assets/showcase/editorial-pintool-slide3-ja.png",
+          "zh": "./assets/showcase/editorial-pintool-slide3-zh.png"
         },
         label: {
           en: 'III · Minimal Region Overlay (⌃⌥A), Cursor Zoom & Memory-Only Privacy',
@@ -1116,9 +1116,9 @@ export const INITIAL_MODULES = [
       {
         type: 'image',
         src: {
-          en: './assets/showcase/macslim-slide1-en.png',
-          ja: './assets/showcase/macslim-slide1-ja.png',
-          zh: './assets/showcase/macslim-slide1-zh.png',
+          "en": "./assets/showcase/editorial-mac-slim-slide1-en.png",
+          "ja": "./assets/showcase/editorial-mac-slim-slide1-ja.png",
+          "zh": "./assets/showcase/editorial-mac-slim-slide1-zh.png"
         },
         label: {
           en: 'I · Itemized Scan of Auto-Update Leftovers, Caches & Historical Logs · Earlier interface',
@@ -1129,9 +1129,9 @@ export const INITIAL_MODULES = [
       {
         type: 'image',
         src: {
-          en: './assets/showcase/macslim-slide2-en.png',
-          ja: './assets/showcase/macslim-slide2-ja.png',
-          zh: './assets/showcase/macslim-slide2-zh.png',
+          "en": "./assets/showcase/editorial-mac-slim-slide2-en.png",
+          "ja": "./assets/showcase/editorial-mac-slim-slide2-ja.png",
+          "zh": "./assets/showcase/editorial-mac-slim-slide2-zh.png"
         },
         label: {
           en: 'II · Personal-Data Notices & Inspection-Only Frameworks · Earlier interface',
@@ -1142,9 +1142,9 @@ export const INITIAL_MODULES = [
       {
         type: 'image',
         src: {
-          en: './assets/showcase/macslim-slide3-en.png',
-          ja: './assets/showcase/macslim-slide3-ja.png',
-          zh: './assets/showcase/macslim-slide3-zh.png',
+          "en": "./assets/showcase/editorial-mac-slim-slide3-en.png",
+          "ja": "./assets/showcase/editorial-mac-slim-slide3-ja.png",
+          "zh": "./assets/showcase/editorial-mac-slim-slide3-zh.png"
         },
         label: {
           en: 'III · Move to Trash & Recovery Records · Earlier interface',
@@ -1381,9 +1381,9 @@ export const INITIAL_MODULES = [
       {
         type: 'image',
         src: {
-          en: './assets/showcase/herogame-slide1-en.png',
-          ja: './assets/showcase/herogame-slide1-ja.png',
-          zh: './assets/showcase/herogame-slide1-zh.png',
+          "en": "./assets/showcase/editorial-herogame-slide1-en.png",
+          "ja": "./assets/showcase/editorial-herogame-slide1-ja.png",
+          "zh": "./assets/showcase/editorial-herogame-slide1-zh.png"
         },
         label: {
           en: 'I · Classic Arcade Hero Select & Stage Preview',
@@ -1394,9 +1394,9 @@ export const INITIAL_MODULES = [
       {
         type: 'image',
         src: {
-          en: './assets/showcase/herogame-slide2-en.png',
-          ja: './assets/showcase/herogame-slide2-ja.png',
-          zh: './assets/showcase/herogame-slide2-zh.png',
+          "en": "./assets/showcase/editorial-herogame-slide2-en.png",
+          "ja": "./assets/showcase/editorial-herogame-slide2-ja.png",
+          "zh": "./assets/showcase/editorial-herogame-slide2-zh.png"
         },
         label: {
           en: 'II · Screen-Shattering Super Attacks & Dynamic Calligraphy (Hawking · Singularity)',
@@ -1407,9 +1407,9 @@ export const INITIAL_MODULES = [
       {
         type: 'image',
         src: {
-          en: './assets/showcase/herogame-slide3-en.png',
-          ja: './assets/showcase/herogame-slide3-ja.png',
-          zh: './assets/showcase/herogame-slide3-zh.png',
+          "en": "./assets/showcase/editorial-herogame-slide3-en.png",
+          "ja": "./assets/showcase/editorial-herogame-slide3-ja.png",
+          "zh": "./assets/showcase/editorial-herogame-slide3-zh.png"
         },
         label: {
           en: 'III · Pure Phaser 3 Physics Battle at Ilios Tower with Three CPU Tiers',
