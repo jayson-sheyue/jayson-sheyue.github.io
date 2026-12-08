@@ -753,7 +753,7 @@ export const INITIAL_MODULES = [
     accent: 'gold',
     stamp: 'No. 03',
     icon: '📻',
-    version: 'v2.7.0',
+    version: 'v2.7.1',
     platforms: [
       'macos',
       'android',
@@ -808,22 +808,22 @@ export const INITIAL_MODULES = [
         {
           label: 'macOS Universal (.dmg)',
           shortLabel: 'macOS .dmg',
-          arch: 'Universal · v2.7.0',
-          url: 'https://github.com/jayson-sheyue/DIYFM/releases/download/v2.7.0/DIYFM-2.7.0-mac-universal.dmg',
+          arch: 'Universal · v2.7.1',
+          url: 'https://github.com/jayson-sheyue/DIYFM/releases/download/v2.7.1/DIYFM-2.7.1-mac-universal.dmg',
         },
         {
           label: 'macOS Universal Archive (.zip)',
           shortLabel: 'macOS .zip',
-          arch: 'Universal · v2.7.0',
-          url: 'https://github.com/jayson-sheyue/DIYFM/releases/download/v2.7.0/DIYFM-2.7.0-mac-universal.zip',
+          arch: 'Universal · v2.7.1',
+          url: 'https://github.com/jayson-sheyue/DIYFM/releases/download/v2.7.1/DIYFM-2.7.1-mac-universal.zip',
         },
       ],
       android: [
         {
           label: 'Android Client (.apk)',
           shortLabel: 'Android .apk',
-          arch: 'Android 8+ · v2.7.0',
-          url: 'https://github.com/jayson-sheyue/DIYFM/releases/download/v2.7.0/DIYFM-2.7.0-android.apk',
+          arch: 'Android 8+ · v2.7.1',
+          url: 'https://github.com/jayson-sheyue/DIYFM/releases/download/v2.7.1/DIYFM-2.7.1-android.apk',
         },
       ],
     },
