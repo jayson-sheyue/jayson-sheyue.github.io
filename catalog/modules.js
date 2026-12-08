@@ -100,7 +100,7 @@ export const INITIAL_MODULES = [
     accent: 'sage',
     stamp: 'No. 01',
     icon: '🍃',
-    version: 'v0.13.1',
+    version: 'v0.14.0',
     platforms: ['macos', 'windows', 'android', 'web'],
     githubRepo: 'jayson-sheyue/Leaflight',
     githubUrl: 'https://github.com/jayson-sheyue/Leaflight',
@@ -151,24 +151,24 @@ export const INITIAL_MODULES = [
         {
           label: 'macOS Apple Silicon (.dmg)',
           shortLabel: 'macOS .dmg',
-          arch: 'arm64 · v0.13.1',
-          url: 'https://github.com/jayson-sheyue/Leaflight/releases/download/v0.13.1/Leaflight-0.13.1-arm64.dmg',
+          arch: 'arm64 · v0.14.0',
+          url: 'https://github.com/jayson-sheyue/Leaflight/releases/download/v0.14.0/Leaflight-0.14.0-arm64.dmg',
         },
       ],
       windows: [
         {
           label: 'Windows Installer (.exe)',
           shortLabel: 'Windows .exe',
-          arch: 'x64 · v0.13.1',
-          url: 'https://github.com/jayson-sheyue/Leaflight/releases/download/v0.13.1/Leaflight-0.13.1-win-x64-setup.exe',
+          arch: 'x64 · v0.14.0',
+          url: 'https://github.com/jayson-sheyue/Leaflight/releases/download/v0.14.0/Leaflight-0.14.0-win-x64-setup.exe',
         },
       ],
       android: [
         {
           label: 'Android Pad Reader (.apk)',
           shortLabel: 'Android .apk',
-          arch: 'v0.3.0-preview.12',
-          url: 'https://github.com/jayson-sheyue/Leaflight/releases/download/android-v0.3.0-preview.12/Leaflight-Reader-0.3.0-preview.12-debug.apk',
+          arch: 'v0.3.0-preview.13',
+          url: 'https://github.com/jayson-sheyue/Leaflight/releases/download/android-v0.3.0-preview.13/Leaflight-Reader-0.3.0-preview.13-debug.apk',
         },
       ],
     },
@@ -191,7 +191,7 @@ export const INITIAL_MODULES = [
         "setupSteps": [
           {
             "title": "1 · Start with a book, without a key",
-            "detail": "Install desktop 0.13.1 or Android preview.12, then import TXT/EPUB or try the offline sample. The Web preview also supports local reading; it does not collect model keys or generate with AI."
+            "detail": "Install desktop 0.14.0 or Android preview.13, then import TXT/EPUB or try the offline sample. The Web preview also supports local reading; it does not collect model keys or generate with AI."
           },
           {
             "title": "2 · Add your own AI service when needed",
@@ -250,7 +250,7 @@ export const INITIAL_MODULES = [
         "setupSteps": [
           {
             "title": "1 · キーなしで、一冊から始める",
-            "detail": "デスクトップ0.13.1またはAndroid preview.12でTXT/EPUBを読み込むか、オフラインの見本を試してください。Web版でもローカル読書ができますが、モデルキーの入力やAI生成には対応しません。"
+            "detail": "デスクトップ0.14.0またはAndroid preview.13でTXT/EPUBを読み込むか、オフラインの見本を試してください。Web版でもローカル読書ができますが、モデルキーの入力やAI生成には対応しません。"
           },
           {
             "title": "2 · 必要になったら、手持ちのAIを設定",
@@ -309,7 +309,7 @@ export const INITIAL_MODULES = [
         "setupSteps": [
           {
             "title": "① 从一本书开始，不必先配 Key",
-            "detail": "安装桌面 0.13.1 或 Android preview.12，导入 TXT/EPUB，或先体验离线示例。网页版也能本地阅读，但不收集模型 Key，也不提供 AI 生成。"
+            "detail": "安装桌面 0.14.0 或 Android preview.13，导入 TXT/EPUB，或先体验离线示例。网页版也能本地阅读，但不收集模型 Key，也不提供 AI 生成。"
           },
           {
             "title": "② 需要创作时，再接入已有的 AI",
