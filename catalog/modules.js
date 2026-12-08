@@ -89,104 +89,148 @@ export const CATALOG_CATEGORIES = [
 
 export const INITIAL_MODULES = [
   {
-    id: 'leaflight',
-    category: 'language-reading',
-    pinned: true,
-    pinnedRank: 1,
-    pinnedTag: 'recommended',
-    feedbackToolOption: 'Leaflight · 叶光书房',
-    kind: 'desktop-app',
-    span: 'standard',
-    accent: 'sage',
-    stamp: 'No. 01',
-    icon: '🍃',
-    version: 'v0.14.0',
-    platforms: ['macos', 'windows', 'android', 'web'],
-    githubRepo: 'jayson-sheyue/Leaflight',
-    githubUrl: 'https://github.com/jayson-sheyue/Leaflight',
-    webPreviewUrl: 'https://jayson-sheyue.github.io/Leaflight/',
-    mediaGallery: [
+    "id": "leaflight",
+    "category": "language-reading",
+    "pinned": true,
+    "pinnedRank": 1,
+    "pinnedTag": "recommended",
+    "feedbackToolOption": "Leaflight · 叶光书房",
+    "kind": "desktop-app",
+    "span": "standard",
+    "accent": "sage",
+    "stamp": "No. 01",
+    "icon": "🍃",
+    "version": "v0.14.0",
+    "platforms": [
+      "macos",
+      "windows",
+      "android",
+      "web"
+    ],
+    "githubRepo": "jayson-sheyue/Leaflight",
+    "githubUrl": "https://github.com/jayson-sheyue/Leaflight",
+    "webPreviewUrl": "https://jayson-sheyue.github.io/Leaflight/",
+    "mediaGallery": [
       {
         "type": "image",
         "src": {
-          "en": "./assets/showcase/editorial-leaflight-slide1-en.png",
-          "ja": "./assets/showcase/editorial-leaflight-slide1-ja.png",
-          "zh": "./assets/showcase/editorial-leaflight-slide1-zh.png"
+          "en": "./assets/showcase/leaflight-overview-slide1-en.png",
+          "ja": "./assets/showcase/leaflight-overview-slide1-ja.png",
+          "zh": "./assets/showcase/leaflight-overview-slide1-zh.png"
         },
         "label": {
-          "en": "I · Your bookshelf, in Rose",
-          "ja": "I · ローズ色の本棚から",
-          "zh": "壹 · 从蔷薇书架开始"
+          "zh": "壹 · 从蔷薇书架开始",
+          "en": "I · Start at the Rose bookshelf",
+          "ja": "I · ローズ色の本棚から"
         }
       },
       {
         "type": "image",
         "src": {
-          "en": "./assets/showcase/editorial-leaflight-slide2-en.png",
-          "ja": "./assets/showcase/editorial-leaflight-slide2-ja.png",
-          "zh": "./assets/showcase/editorial-leaflight-slide2-zh.png"
+          "en": "./assets/showcase/leaflight-overview-slide2-en.png",
+          "ja": "./assets/showcase/leaflight-overview-slide2-ja.png",
+          "zh": "./assets/showcase/leaflight-overview-slide2-zh.png"
         },
         "label": {
-          "en": "II · Japanese readings, on desktop and Android",
-          "ja": "II · デスクトップとAndroidで、ふりがな読書",
-          "zh": "贰 · 桌面与 Android，带着假名读日文"
+          "zh": "贰 · 英日阅读与振假名",
+          "en": "II · Read English and Japanese, with furigana",
+          "ja": "II · 英日読書とふりがな"
         }
       },
       {
         "type": "image",
         "src": {
-          "en": "./assets/showcase/editorial-leaflight-slide3-en.png",
-          "ja": "./assets/showcase/editorial-leaflight-slide3-ja.png",
-          "zh": "./assets/showcase/editorial-leaflight-slide3-zh.png"
+          "en": "./assets/showcase/leaflight-overview-slide3-en.png",
+          "ja": "./assets/showcase/leaflight-overview-slide3-ja.png",
+          "zh": "./assets/showcase/leaflight-overview-slide3-zh.png"
         },
         "label": {
-          "en": "III · Your model key, your writing practice",
-          "ja": "III · 手持ちのAPIキーで、創作と作文練習",
-          "zh": "叁 · 用已有的模型 Key，创作与练笔"
+          "zh": "叁 · 四类官方 Key，自选模型",
+          "en": "III · Four official AI services, your model key",
+          "ja": "III · 4つの公式AIサービスを選ぶ"
+        }
+      },
+      {
+        "type": "image",
+        "src": {
+          "en": "./assets/showcase/leaflight-overview-slide4-en.png",
+          "ja": "./assets/showcase/leaflight-overview-slide4-ja.png",
+          "zh": "./assets/showcase/leaflight-overview-slide4-zh.png"
+        },
+        "label": {
+          "zh": "肆 · 写作稿纸与反馈",
+          "en": "IV · A writing desk and feedback",
+          "ja": "IV · 作文の草稿とフィードバック"
+        }
+      },
+      {
+        "type": "image",
+        "src": {
+          "en": "./assets/showcase/leaflight-overview-slide5-en.png",
+          "ja": "./assets/showcase/leaflight-overview-slide5-ja.png",
+          "zh": "./assets/showcase/leaflight-overview-slide5-zh.png"
+        },
+        "label": {
+          "zh": "伍 · 高光、词句收藏与本书笔记",
+          "en": "V · Highlights, saved words and a book notebook",
+          "ja": "V · ハイライト・単語と文・本のノート"
+        }
+      },
+      {
+        "type": "image",
+        "src": {
+          "en": "./assets/showcase/leaflight-overview-slide6-en.png",
+          "ja": "./assets/showcase/leaflight-overview-slide6-ja.png",
+          "zh": "./assets/showcase/leaflight-overview-slide6-zh.png"
+        },
+        "label": {
+          "zh": "陆 · 阅读 PDF 与笔记 PDF",
+          "en": "VI · Reading PDF and notebook PDF",
+          "ja": "VI · 読書用PDFとノートPDF"
         }
       }
     ],
-    downloads: {
-      macos: [
+    "downloads": {
+      "macos": [
         {
-          label: 'macOS Apple Silicon (.dmg)',
-          shortLabel: 'macOS .dmg',
-          arch: 'arm64 · v0.14.0',
-          url: 'https://github.com/jayson-sheyue/Leaflight/releases/download/v0.14.0/Leaflight-0.14.0-arm64.dmg',
-        },
+          "label": "macOS Apple Silicon (.dmg)",
+          "shortLabel": "macOS .dmg",
+          "arch": "arm64 · v0.14.0",
+          "url": "https://github.com/jayson-sheyue/Leaflight/releases/download/v0.14.0/Leaflight-0.14.0-arm64.dmg"
+        }
       ],
-      windows: [
+      "windows": [
         {
-          label: 'Windows Installer (.exe)',
-          shortLabel: 'Windows .exe',
-          arch: 'x64 · v0.14.0',
-          url: 'https://github.com/jayson-sheyue/Leaflight/releases/download/v0.14.0/Leaflight-0.14.0-win-x64-setup.exe',
-        },
+          "label": "Windows Installer (.exe)",
+          "shortLabel": "Windows .exe",
+          "arch": "x64 · v0.14.0",
+          "url": "https://github.com/jayson-sheyue/Leaflight/releases/download/v0.14.0/Leaflight-0.14.0-win-x64-setup.exe"
+        }
       ],
-      android: [
+      "android": [
         {
-          label: 'Android Pad Reader (.apk)',
-          shortLabel: 'Android .apk',
-          arch: 'v0.3.0-preview.13',
-          url: 'https://github.com/jayson-sheyue/Leaflight/releases/download/android-v0.3.0-preview.13/Leaflight-Reader-0.3.0-preview.13-debug.apk',
-        },
-      ],
+          "label": "Android Pad Reader (.apk)",
+          "shortLabel": "Android .apk",
+          "arch": "v0.3.0-preview.13",
+          "url": "https://github.com/jayson-sheyue/Leaflight/releases/download/android-v0.3.0-preview.13/Leaflight-Reader-0.3.0-preview.13-debug.apk"
+        }
+      ]
     },
-    i18n: {
+    "i18n": {
       "en": {
         "name": "Leaflight · 叶光书房",
-        "tagline": "A quiet place to read English and Japanese: import TXT/EPUB books, create level-targeted stories with your own model key, and practice writing on desktop.",
+        "tagline": "A local home for English and Japanese reading, story creation and writing practice. Bring a book or your model key, keep highlights and notes as you read, and export a PDF when you want to review.",
         "tags": [
-          "macOS / Windows",
-          "Android",
-          "TXT / EPUB",
-          "Optional AI",
-          "Japanese furigana"
+          "EN / JA reading",
+          "Your AI service",
+          "Desktop writing",
+          "Highlights / notes",
+          "PDF exports"
         ],
         "highlights": [
-          "Start reading without an API key. Import books or borrow community stories; Rose is the new default among ten textured reading themes.",
-          "Use Google AI Studio, Vertex AI Express, DeepSeek or OpenAI on desktop and Android, with a separate key and editable model ID for each service.",
-          "Fill missing Japanese readings while keeping the prose. Desktop also offers English/Japanese writing feedback and 24 curated science units."
+          "Start at the bookshelf: import TXT/EPUB or borrow community stories, choose among ten themes including Rose, and read offline with Japanese furigana.",
+          "Optionally connect Google AI Studio, Vertex AI Express, DeepSeek or OpenAI to create level-targeted fiction. Desktop adds writing feedback and science study notes.",
+          "Keep what you read: highlights, comments, saved words and sentences, a book notebook, plus reading/notebook PDFs on desktop and Android."
         ],
         "setupSteps": [
           {
@@ -198,13 +242,21 @@ export const INITIAL_MODULES = [
             "detail": "Desktop: System settings → AI service. Android: Create story → AI settings. Choose the service that issued your key, enter a supported model ID and save. Connection tests and generation may incur API charges."
           },
           {
-            "title": "3 · Keep your library when updating",
+            "title": "3 · Select a passage and leave a thought",
+            "detail": "Drag-select on desktop or long-press on Android to highlight, comment, save a word or save a sentence. Open Book notebook to organize them or add a whole-book or chapter note."
+          },
+          {
+            "title": "4 · Choose a PDF for the way you review",
+            "detail": "Reading PDF includes complete prose, highlights and numbered chapter-end comments. Notebook PDF focuses on saved items and notes, using current filters/grouping when exported from the notebook. On Android, choose Save as PDF in the system print dialog, then select a destination and save."
+          },
+          {
+            "title": "5 · Keep your library when updating",
             "detail": "Export a backup, save drafts and wait for tasks before replacing the installed app. Keep its data directory. macOS downloads are ad-hoc signed and not notarized; consult the repository installation guide if blocked."
           }
         ],
         "usageGuide": [
           {
-            "badge": "READ 01",
+            "badge": "01",
             "title": "Bring a book and settle into Rose",
             "bullets": [
               "Import TXT/EPUB novels, or download a community story and read it offline. Imported text and available readings are retained; original images and page design are not reproduced.",
@@ -213,7 +265,7 @@ export const INITIAL_MODULES = [
             ]
           },
           {
-            "badge": "READ 02",
+            "badge": "02",
             "title": "Read Japanese with fewer missing readings",
             "bullets": [
               "Japanese generation requests furigana for all kanji in titles and prose. Missing readings trigger at most one extra request per preview or chapter; it may be billed. A coverage check does not guarantee correct pronunciation.",
@@ -222,30 +274,58 @@ export const INITIAL_MODULES = [
             ]
           },
           {
-            "badge": "CREATE 03",
-            "title": "Choose your model, then write in your own words",
+            "badge": "03",
+            "title": "Your model key, your choice of service",
             "bullets": [
-              "Google AI Studio, Vertex AI Express, DeepSeek and OpenAI keep independent keys and model IDs. Test the unsaved form before saving if desired. Services do not switch automatically, and retries use your current saved settings.",
-              "On desktop, keep English/Japanese drafts, use task materials and receive qualitative feedback on grammar, vocabulary, logic and fluency. Save a reference revision as a new draft to keep your original. The 24 science units add separate local reference notes.",
-              "Reading stays local and works offline after saving. Generation and reviews send relevant text to the selected service. Keys use the OS credential facility or Android Keystore and are excluded from backups; library backup files are not encrypted by default."
+              "Use Google AI Studio, Vertex AI Express, DeepSeek or OpenAI. Each official service keeps its own key and editable model ID; keys are never reused across services.",
+              "Enter a model available to your account and test the unsaved form. Connection tests and generation may be billed; services do not switch automatically.",
+              "Review a sample and outline before saving chapters individually or in a batch. English CEFR A2–C1 and Japanese JLPT N5–N1 are learning targets, not certified ratings."
+            ]
+          },
+          {
+            "badge": "04",
+            "title": "After reading, write something in your own words",
+            "bullets": [
+              "The desktop writing desk saves English/Japanese drafts, task prompts and materials, with qualitative feedback on grammar, vocabulary, logic and fluency.",
+              "Save a reference revision as a new draft to preserve your original. Model feedback is not an exam score or external fact check.",
+              "24 science units offer separate local reference notes and practice tasks. Android supports reading and story creation; writing review and science notebooks are desktop features."
+            ]
+          },
+          {
+            "badge": "05",
+            "title": "Save a passage, then reflect on the whole book",
+            "bullets": [
+              "Select English or Japanese prose to highlight, comment, save a word or save a sentence. Choose among four highlight colors and add a definition, thought or tag.",
+              "Book notebook brings highlights, vocabulary, sentences and free-form notes together. Keep a whole-book reflection or a chapter note, then edit or delete it when needed.",
+              "Filter by type, tag, chapter or current starting page; group by chapter or type, search comments and quotes, and jump to the source. Screen page numbers change with layout; PDFs repaginate.",
+              "Notes stay on this device, follow novel backups and are excluded from public book-pool sharing. Keep backups safe; backup files are not encrypted by default."
+            ]
+          },
+          {
+            "badge": "06",
+            "title": "One PDF to read; another to review",
+            "bullets": [
+              "Reading PDF includes complete chapters, visible highlights and numbered chapter-end comments, keeping the book with your thoughts.",
+              "Notebook PDF collects saved items and notes, using current filters and grouping when exported from the notebook. Either export can include Japanese furigana.",
+              "PDF notes are visible, flattened content, not editable annotation objects in a PDF editor. Choose a destination on desktop; on Android, finish Save as PDF in the system print dialog."
             ]
           }
         ]
       },
       "ja": {
         "name": "Leaflight · 葉光書房",
-        "tagline": "英語と日本語を、自分のペースで。TXT/EPUBを読み、手持ちのモデルAPIキーでレベル別の物語を作り、デスクトップで作文を練習する小さな書房です。",
+        "tagline": "英語・日本語の読書、物語作成、作文練習をひとつの書房に。手持ちの本やモデルAPIキーで始め、読書中のハイライト・単語・ノートを残し、必要なときにPDFで振り返れます。",
         "tags": [
-          "macOS / Windows",
-          "Android",
-          "TXT / EPUB",
-          "AIは任意",
-          "ふりがな"
+          "英日読書",
+          "複数AIサービス",
+          "デスクトップ作文",
+          "ハイライト・ノート",
+          "PDF書き出し"
         ],
         "highlights": [
-          "読書はAPIキー不要。手持ちの本や共有作品を読み、ローズを初期テーマとする10種類の紙目・グラデーションを楽しめます。",
-          "デスクトップとAndroidでGoogle AI Studio、Vertex AI Express、DeepSeek、OpenAIに対応。キーとモデルIDはサービスごとに設定できます。",
-          "本文を残したまま日本語の読みを補完。デスクトップには英日作文のフィードバックと24の科学学習単元もあります。"
+          "まずは本棚から。TXT/EPUBや共有作品を読み込み、ローズを含む10テーマとふりがなでオフライン読書を楽しめます。",
+          "必要に応じてGoogle AI Studio、Vertex AI Express、DeepSeek、OpenAIで物語を作成。デスクトップでは作文の助言と科学学習ノートも利用できます。",
+          "読んだことを残すハイライト・コメント・単語と文の保存・本のノート、読書用／ノートPDFをデスクトップとAndroidで使えます。"
         ],
         "setupSteps": [
           {
@@ -257,13 +337,21 @@ export const INITIAL_MODULES = [
             "detail": "デスクトップは「システム設定 → AIサービス」、Androidは「物語作成 → AI設定」へ。キーを発行したサービスと利用可能なモデルIDを選んで保存します。接続テストや生成にはAPI料金がかかる場合があります。"
           },
           {
-            "title": "3 · 更新時も、本と設定を引き継ぐ",
+            "title": "3 · 本文を選び、気づきを残す",
+            "detail": "デスクトップではドラッグ、Androidでは長押しで、ハイライト・コメント・単語保存・文保存を選びます。「この本のノート」で整理し、本全体や章のメモも追加できます。"
+          },
+          {
+            "title": "4 · 振り返りに合うPDFを選ぶ",
+            "detail": "読書用PDFには本文全体、ハイライト、章末の番号付きコメントを収録。ノートPDFは保存項目やメモをまとめ、ノート画面からは現在の絞り込み・分類を引き継ぎます。Androidはシステム印刷画面で「PDF形式で保存」を選び、保存先を指定してください。"
+          },
+          {
+            "title": "5 · 更新時も、本と設定を引き継ぐ",
             "detail": "バックアップを書き出し、下書きの保存とタスク終了を確認してからアプリを置き換えます。データフォルダーは残してください。macOS版はad-hoc署名でApple公証がないため、起動が制限された場合はリポジトリの導入手順を確認してください。"
           }
         ],
         "usageGuide": [
           {
-            "badge": "読書 01",
+            "badge": "01",
             "title": "手持ちの本を、ローズ色の書房へ",
             "bullets": [
               "TXT/EPUB小説を読み込むか、共有作品をダウンロードしてオフラインで読みます。本文と利用可能な読み情報を保持し、元の画像や紙面レイアウトは再現しません。",
@@ -272,7 +360,7 @@ export const INITIAL_MODULES = [
             ]
           },
           {
-            "badge": "読書 02",
+            "badge": "02",
             "title": "読みの抜けを補いながら、日本語を読む",
             "bullets": [
               "日本語生成では題名と本文の全漢字に読みを要求します。不足があれば見本・章ごとに最大1回追加で補完します。追加料金が発生する場合があり、網羅性の確認は読みの正確さを保証しません。",
@@ -281,30 +369,58 @@ export const INITIAL_MODULES = [
             ]
           },
           {
-            "badge": "創作 03",
-            "title": "モデルを選び、自分の言葉で書く",
+            "badge": "03",
+            "title": "手持ちのAPIキーで、モデルを選ぶ",
             "bullets": [
-              "Google AI Studio、Vertex AI Express、DeepSeek、OpenAIのキーとモデルIDを個別に保持します。保存前の接続テストも可能です。サービスは自動で切り替わらず、再試行には現在の保存設定を使います。",
-              "デスクトップでは英日作文の下書き、課題資料、文法・語彙・論理・流暢さの定性的な助言を利用できます。参考改稿を別の下書きとして保存し、原文を残せます。24の科学単元には独立した参考ノートがあります。",
-              "保存後の読書は端末内でオフライン利用できます。生成・添削時は関連する文章を選択サービスへ送信します。キーはOSの資格情報機能またはAndroid Keystoreで保護し、バックアップには含めません。読書バックアップは標準では暗号化されません。"
+              "Google AI Studio、Vertex AI Express、DeepSeek、OpenAIの4つの公式サービスに対応。キーと編集可能なモデルIDを個別に保存し、他サービスへキーを流用しません。",
+              "アカウントで使えるモデルIDを入力し、保存前に接続テストも可能。テストや生成は有料の場合があり、サービスは自動で切り替わりません。",
+              "見本と構成を確認し、章を個別または連続で保存。英語CEFR A2–C1・日本語JLPT N5–N1は学習目標で、公式な難易度認定ではありません。"
+            ]
+          },
+          {
+            "badge": "04",
+            "title": "読んだあと、自分の言葉でも書いてみる",
+            "bullets": [
+              "デスクトップの作文画面で英日草稿、課題、資料を保存し、文法・語彙・論理・流暢さの定性的な助言を受けられます。",
+              "参考改稿は別の草稿として保存し、原文を残せます。モデルの助言は試験スコアや外部の事実確認ではありません。",
+              "24の科学単元には独立した参考ノートと作文課題もあります。Androidは読書と物語作成に対応し、作文添削と科学ノートはデスクトップ機能です。"
+            ]
+          },
+          {
+            "badge": "05",
+            "title": "一節を保存し、本全体の感想も残す",
+            "bullets": [
+              "英語・日本語の本文を選び、ハイライト、コメント、単語保存、文保存を使えます。4色のハイライトと、意味・感想・タグを残せます。",
+              "「この本のノート」にハイライト・単語・文・自由なメモを集約。本全体の感想や章ごとの気づきを保存し、編集・削除できます。",
+              "種類・タグ・章・現在の開始ページで絞り、章別・種類別に分類。コメントや引用を検索し、原文へ戻れます。画面のページ番号は組版で変わり、PDFは別に改ページされます。",
+              "ノートは端末内に保存し、小説のバックアップと一緒に移せます。公開の共有書庫には個人の注記を含めません。バックアップは標準では暗号化されないため、大切に保管してください。"
+            ]
+          },
+          {
+            "badge": "06",
+            "title": "読み続けるPDFと、振り返るPDF",
+            "bullets": [
+              "読書用PDFは章の全文、見えるハイライト、章末の番号付きコメントを収録し、本と自分の考えを一緒に残します。",
+              "ノートPDFは保存した単語・文・メモを集め、ノート画面からは現在の絞り込みと分類を使います。どちらも日本語のふりがなを含めるか選べます。",
+              "PDFの注記は見える固定内容で、PDF編集ソフト用の編集可能な注釈オブジェクトではありません。デスクトップは保存先を選び、Androidはシステム印刷画面でPDF保存を完了します。"
             ]
           }
         ]
       },
       "zh": {
         "name": "Leaflight · 叶光书房",
-        "tagline": "把英文和日文读成自己的节奏：导入 TXT/EPUB，用已有的模型 API 创作分级小说，再在桌面上练习写作。",
+        "tagline": "英日阅读、按级创作与写作练习的本地书房。导入自己的书，选择已有的模型 Key，读写之间留下高光、词句与笔记，再按需导出 PDF。",
         "tags": [
-          "macOS / Windows",
-          "Android",
-          "TXT / EPUB",
-          "AI 按需使用",
-          "日语振假名"
+          "英日阅读",
+          "多模型 Key",
+          "桌面写作",
+          "高光 / 笔记",
+          "PDF 导出"
         ],
         "highlights": [
-          "不配 Key 也能读。导入自己的书，或借阅共享作品；十套纸纹渐变主题，新用户默认蔷薇。",
-          "桌面与 Android 均支持 Google AI Studio、Vertex AI Express、DeepSeek、OpenAI，分别保存 Key，自主填写模型 ID。",
-          "保留正文，补齐遗漏的日语注音。桌面另有英日写作反馈与 24 个科学学习单元。"
+          "从书架开始：导入 TXT/EPUB、借阅共享作品，选择蔷薇等十套阅读主题，带着日语振假名离线读。",
+          "按需接入 Google AI Studio、Vertex AI Express、DeepSeek 或 OpenAI，创作分级故事；桌面还能独立写作、获取反馈与查看科学手记。",
+          "把阅读留下来：高光备注、词汇句子收藏和本书笔记，支持阅读 PDF 与笔记 PDF；桌面与 Android 都能用。"
         ],
         "setupSteps": [
           {
@@ -316,13 +432,21 @@ export const INITIAL_MODULES = [
             "detail": "桌面进入「系统设置 → AI 服务」，Android 进入「创作 → AI 设置」。选择签发 Key 的服务，填写可用的模型 ID 后保存。连接测试与生成均可能产生 API 费用。"
           },
           {
-            "title": "③ 升级时，把书库和设置留下",
+            "title": "③ 选中文字，留下你的理解",
+            "detail": "桌面拖选正文，Android 长按选择：添加高光与备注，或收藏词汇、句子。打开「本书笔记」整理收藏，也可新建整本书或某一章的笔记。"
+          },
+          {
+            "title": "④ 选择适合复习的 PDF",
+            "detail": "阅读 PDF 带完整正文、高光和章末编号备注；笔记 PDF 专注收藏与笔记，从笔记面板导出时沿用当前筛选与分组。Android 在系统打印窗口选择「保存为 PDF」，再选位置保存。"
+          },
+          {
+            "title": "⑤ 升级时，把书库和设置留下",
             "detail": "先导出备份，保存草稿并等待任务结束，再覆盖替换应用，保留原数据目录。macOS 版采用 ad-hoc 签名、未经 Apple 公证；如被系统阻止，请参照仓库安装说明。"
           }
         ],
         "usageGuide": [
           {
-            "badge": "阅读 01",
+            "badge": "01",
             "title": "把手头的书，放进蔷薇书房",
             "bullets": [
               "导入 TXT/EPUB 小说，或下载共享作品后离线阅读。保留正文与已有注音；不复刻原书图片和复杂排版。",
@@ -331,7 +455,7 @@ export const INITIAL_MODULES = [
             ]
           },
           {
-            "badge": "阅读 02",
+            "badge": "02",
             "title": "带着假名读日文，把遗漏补上",
             "bullets": [
               "日语生成会要求标题和正文中的全部汉字提供注音；若有遗漏，每份试读或章节最多再补全一次。追加调用可能收费，覆盖完整也不代表读音一定正确。",
@@ -340,17 +464,45 @@ export const INITIAL_MODULES = [
             ]
           },
           {
-            "badge": "创作 03",
-            "title": "选自己的模型，再用自己的话写作",
+            "badge": "03",
+            "title": "用手头的 Key，选择自己的模型",
             "bullets": [
-              "Google AI Studio、Vertex AI Express、DeepSeek、OpenAI 的 Key 与模型 ID 独立保存，可测试未保存的表单。服务不会自动切换；明确重试时使用当前保存的设置。",
-              "桌面可保存英日写作草稿、查看题目资料，并获得语法、词汇、逻辑、流畅度的定性反馈。参考改稿可另存为新草稿，保留原文；24 个科学单元另有独立参考手记。",
-              "保存后的阅读可在本机离线进行；生成与评审会把相关文本发送给所选服务。Key 由系统凭据设施或 Android Keystore 保护，不进入备份；书库备份文件默认不加密。"
+              "支持 Google AI Studio、Vertex AI Express、DeepSeek、OpenAI 四类官方服务。各自独立保存 Key 与模型 ID，不跨服务复用密钥。",
+              "可填写当前账户支持的模型 ID，并测试未保存的表单；测试与生成可能收费，服务不会自动切换。",
+              "先看试读与大纲，再逐章或连续保存分级故事。英语 CEFR A2–C1、日语 JLPT N5–N1 是学习目标，不是官方难度认证。"
+            ]
+          },
+          {
+            "badge": "04",
+            "title": "读完之后，再用自己的话写一段",
+            "bullets": [
+              "桌面写作区保存英日草稿、题目与资料，并提供语法、词汇、逻辑、流畅度四方面的定性反馈。",
+              "参考修订稿可以另存为新草稿，保留原文；不把模型反馈当作考试分数或外部事实核验。",
+              "24 个科学单元另有本地参考手记和写作练习。Android 支持阅读与故事创作，写作评审和科学手记属于桌面功能。"
+            ]
+          },
+          {
+            "badge": "05",
+            "title": "在阅读中收藏，也为整本书写下想法",
+            "bullets": [
+              "在英文或日文正文中选取文字，选择高光、备注、收藏词汇或收藏句子。高光有四种颜色，可补充释义、感想与标签。",
+              "「本书笔记」集中显示高光、词汇、句子与自由笔记。整本书的读后记和某一章的想法，都能独立保存、编辑和删除。",
+              "按类型、标签、章节或当前起始页筛选，按章节或类型分组，搜索备注与引文，再一键回到原文。页码随窗口与排版变化，PDF 会重新分页。",
+              "笔记仅保存在本机，随小说备份迁移，公开书池分享不包含私人批注。请妥善保存备份；文件默认不加密。"
+            ]
+          },
+          {
+            "badge": "06",
+            "title": "一份继续阅读，一份专注复习",
+            "bullets": [
+              "阅读 PDF：完整章节、可见高光，以及章末编号备注，适合把书和自己的思考一起保存。",
+              "笔记 PDF：集中查看收藏与笔记，从笔记面板导出时使用当前筛选和分组。两种导出均可选择保留日语振假名。",
+              "PDF 中的批注是可见、固定的内容，不是可在 PDF 软件中继续编辑的注释对象。桌面选择保存位置；Android 需要在系统打印窗口完成「保存为 PDF」。"
             ]
           }
         ]
       }
-    },
+    }
   },
   {
     id: 'fuci',
