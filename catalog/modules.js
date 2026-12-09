@@ -757,7 +757,7 @@ export const INITIAL_MODULES = [
     platforms: [
       'macos',
       'android',
-      'web',
+      'web'
     ],
     githubRepo: 'jayson-sheyue/DIYFM',
     githubUrl: 'https://github.com/jayson-sheyue/DIYFM',
@@ -766,42 +766,107 @@ export const INITIAL_MODULES = [
       {
         type: 'image',
         src: {
-          "en": "./assets/showcase/editorial-diyfm-slide1-en.png",
-          "ja": "./assets/showcase/editorial-diyfm-slide1-ja.png",
-          "zh": "./assets/showcase/editorial-diyfm-slide1-zh.png"
+          en: './assets/showcase/diyfm-271-overview-slide1-en.png',
+          ja: './assets/showcase/diyfm-271-overview-slide1-ja.png',
+          zh: './assets/showcase/diyfm-271-overview-slide1-zh.png'
         },
         label: {
-          en: 'I · Listen to a Fictional Letter in English or Japanese · Earlier interface',
-          ja: 'I · 英語・日本語で聴く「架空のお便りラジオ」 · 旧画面の参考図',
-          zh: '壹 · 拆开一封虚构来信：英日双语慢速陪伴电台 · 早期界面示意',
-        },
+          en: '01 · Listen to a sample without a key',
+          ja: '01 · キーなしでサンプルのお便りを聴く',
+          zh: '01 · 免 Key，先听一封样例来信'
+        }
       },
       {
         type: 'image',
         src: {
-          "en": "./assets/showcase/editorial-diyfm-slide2-en.png",
-          "ja": "./assets/showcase/editorial-diyfm-slide2-ja.png",
-          "zh": "./assets/showcase/editorial-diyfm-slide2-zh.png"
+          en: './assets/showcase/diyfm-271-overview-slide2-en.png',
+          ja: './assets/showcase/diyfm-271-overview-slide2-ja.png',
+          zh: './assets/showcase/diyfm-271-overview-slide2-zh.png'
         },
         label: {
-          en: 'II · Previewable Two-Host Voices & Lyria Background Music · Earlier interface',
-          ja: 'II · 2人のパーソナリティ音声とBGMの試聴・選択 · 旧画面の参考図',
-          zh: '贰 · 双主播声线试听与 Lyria 背景音乐混音合成 · 早期界面示意',
-        },
+          en: '02 · Phone library and full-screen player',
+          ja: '02 · スマホのライブラリと全画面プレーヤー',
+          zh: '02 · 手机节目库与全屏播放器'
+        }
       },
       {
         type: 'image',
         src: {
-          "en": "./assets/showcase/editorial-diyfm-slide3-en.png",
-          "ja": "./assets/showcase/editorial-diyfm-slide3-ja.png",
-          "zh": "./assets/showcase/editorial-diyfm-slide3-zh.png"
+          en: './assets/showcase/diyfm-271-overview-slide3-en.png',
+          ja: './assets/showcase/diyfm-271-overview-slide3-ja.png',
+          zh: './assets/showcase/diyfm-271-overview-slide3-zh.png'
         },
         label: {
-          en: 'III · Channel Packages & Local Listening · Earlier interface',
-          ja: 'III · 番組パッケージとローカル再生 · 旧画面の参考図',
-          zh: '叁 · 频道包分享与本地收听 · 早期界面示意',
-        },
+          en: '03 · Follow the transcript and keep listening',
+          ja: '03 · 台本を追い、縮小しても聴き続ける',
+          zh: '03 · 逐句跟随，收起后继续听'
+        }
       },
+      {
+        type: 'image',
+        src: {
+          en: './assets/showcase/diyfm-271-overview-slide4-en.png',
+          ja: './assets/showcase/diyfm-271-overview-slide4-ja.png',
+          zh: './assets/showcase/diyfm-271-overview-slide4-zh.png'
+        },
+        label: {
+          en: '04 · Create a series around your own theme',
+          ja: '04 · 自分のテーマで番組を作る',
+          zh: '04 · 用自己的主题开设栏目'
+        }
+      },
+      {
+        type: 'image',
+        src: {
+          en: './assets/showcase/diyfm-271-overview-slide5-en.png',
+          ja: './assets/showcase/diyfm-271-overview-slide5-ja.png',
+          zh: './assets/showcase/diyfm-271-overview-slide5-zh.png'
+        },
+        label: {
+          en: '05 · Choose two voices and a music scene',
+          ja: '05 · 二人の声と音楽シーンを選ぶ',
+          zh: '05 · 选择双主播和底乐场景'
+        }
+      },
+      {
+        type: 'image',
+        src: {
+          en: './assets/showcase/diyfm-271-overview-slide6-en.png',
+          ja: './assets/showcase/diyfm-271-overview-slide6-ja.png',
+          zh: './assets/showcase/diyfm-271-overview-slide6-zh.png'
+        },
+        label: {
+          en: '06 · Discover and save curated channels',
+          ja: '06 · おすすめ番組を見つけて保存',
+          zh: '06 · 从精选发现并收藏频道'
+        }
+      },
+      {
+        type: 'image',
+        src: {
+          en: './assets/showcase/diyfm-271-overview-slide7-en.png',
+          ja: './assets/showcase/diyfm-271-overview-slide7-ja.png',
+          zh: './assets/showcase/diyfm-271-overview-slide7-zh.png'
+        },
+        label: {
+          en: '07 · Select episodes and save a sharing ZIP',
+          ja: '07 · 各回を選んで共有ZIPを保存',
+          zh: '07 · 选择成片，保存频道分享包'
+        }
+      },
+      {
+        type: 'image',
+        src: {
+          en: './assets/showcase/diyfm-271-overview-slide8-en.png',
+          ja: './assets/showcase/diyfm-271-overview-slide8-ja.png',
+          zh: './assets/showcase/diyfm-271-overview-slide8-zh.png'
+        },
+        label: {
+          en: '08 · Interface language, your key and library backups',
+          ja: '08 · 表示言語・自分のキー・全体バックアップ',
+          zh: '08 · 界面语言、自己的 Key 与整库备份'
+        }
+      }
     ],
     downloads: {
       macos: [
@@ -809,212 +874,320 @@ export const INITIAL_MODULES = [
           label: 'macOS Universal (.dmg)',
           shortLabel: 'macOS .dmg',
           arch: 'Universal · v2.7.1',
-          url: 'https://github.com/jayson-sheyue/DIYFM/releases/download/v2.7.1/DIYFM-2.7.1-mac-universal.dmg',
+          url: 'https://github.com/jayson-sheyue/DIYFM/releases/download/v2.7.1/DIYFM-2.7.1-mac-universal.dmg'
         },
         {
           label: 'macOS Universal Archive (.zip)',
           shortLabel: 'macOS .zip',
           arch: 'Universal · v2.7.1',
-          url: 'https://github.com/jayson-sheyue/DIYFM/releases/download/v2.7.1/DIYFM-2.7.1-mac-universal.zip',
-        },
+          url: 'https://github.com/jayson-sheyue/DIYFM/releases/download/v2.7.1/DIYFM-2.7.1-mac-universal.zip'
+        }
       ],
       android: [
         {
           label: 'Android Client (.apk)',
           shortLabel: 'Android .apk',
           arch: 'Android 8+ · v2.7.1',
-          url: 'https://github.com/jayson-sheyue/DIYFM/releases/download/v2.7.1/DIYFM-2.7.1-android.apk',
-        },
-      ],
+          url: 'https://github.com/jayson-sheyue/DIYFM/releases/download/v2.7.1/DIYFM-2.7.1-android.apk'
+        }
+      ]
     },
     i18n: {
       en: {
         name: 'DIYFM · 来信电台 (Letter Radio)',
-        tagline: 'A letter, two hosts, another language. Listen to English or Japanese during your commute or chores, then create a themed series of your own; the phone layout keeps finished episodes playing as you browse.',
+        tagline: 'Two hosts, one fictional letter, another language. Try English or Japanese radio without a key, create a series around your interests, and take the episodes and transcripts with you.',
         tags: [
-          'English & Japanese',
+          'English / Japanese radio',
           'Listen without a key',
-          'Phone player',
-          'macOS · Android · Web',
+          'Read along & keep playing',
+          'Mac · Android · Web'
         ],
         highlights: [
-          'Try samples without an account or key; Mac and Android bundle English/Japanese samples, and saved episodes can be replayed offline',
-          '2.7.0 phone library, series list, episode details and full-screen player, with a persistent mini player, estimated sentence highlighting, speed controls and looping',
-          'Create a themed two-host series with your own Gemini key; export MP3s, channel ZIPs or full backups. Generation and first voice/music previews may incur charges',
+          'Listen first: samples and curated channels need no account or key. Save a channel locally; Mac and Android bundle samples for offline listening',
+          'Make it yours: choose a theme, listening language, level, about 3 / 5 / 10 / 15 minutes, two host voices and optional background music',
+          'Keep listening and keep a copy: full and mini phone players, estimated sentence following, speed and repeat controls, MP3, channel ZIPs and library backups'
         ],
         setupSteps: [
           {
-            title: '1 · Listen to a sample first',
-            detail: 'Open the website or install the macOS 13+ Universal app / Android 8+ APK. On phones, choose Library → Listen to a sample letter; on wider screens, play from Home. No account or key needed.',
+            title: '1 · Listen before setting anything up',
+            detail: 'Open the website or install the macOS 13+ Universal app / Android 8+ APK. Choose English or Japanese on Home; phones start at Library → Listen to a sample letter. No account or key needed.'
           },
           {
-            title: '2 · Save a channel and open the player',
-            detail: 'Choose Discover → Add locally. Tap the mini player on phones to open the full-screen player, transcript and playback settings. Settings also lets you change the interface language.',
+            title: '2 · Keep a channel in your pocket',
+            detail: 'Preview a channel in Discover, then Add to library. Select an episode on your phone, open the transcript for the current sentence, or minimize the player and keep browsing.'
           },
           {
-            title: '3 · Enable a key when you want to create',
-            detail: 'Enable your own Gemini key under Settings → Production and previews → Your API key, then create a series. The key clears on refresh or exit; generation needs internet and may incur charges.',
-          },
+            title: '3 · Bring a key when you want to create',
+            detail: 'Enable your own Gemini key in Settings → Production & previews, then create a series. Production and uncached voice/music previews call models and may incur charges. The key stays in page memory and clears on refresh or exit.'
+          }
         ],
         usageGuide: [
           {
             badge: 'LISTEN 01',
-            title: 'Start with ready-made English and Japanese letter radio',
+            title: 'Start with a ready-made letter',
             bullets: [
-              'Samples and curated channels need no key. Listen first, then add a curated channel locally; no quizzes, recording, speaking drills or check-ins are required.',
-              'The 2.7.0 phone flow is Library → Series → Episode details → Full-screen player. Search series and browse phone pages while finished audio continues in the mini player; Android Back closes the current layer first.',
-              'Open transcripts or playback settings when needed: change speed, loop one episode or cycle through completed episodes in a series. Sentence highlighting is estimated; manual scrolling pauses following until Back to current sentence.',
-              'Web needs internet on first load; Mac and Android bundle offline samples. Saved audio works offline when the app can open. Letters are fictional and voices synthetic; phrasing and pronunciation can be imperfect.',
-            ],
+              'Samples and curated channels play without a key. Two hosts discuss a fictional letter in English or Japanese, without recording, speaking drills, quizzes or check-ins.',
+              'Mac and Android bundle samples. Saved finished episodes replay offline; the website needs internet on its first load. Each device and browser keeps a separate library.',
+              'AI-generated wording and pronunciation can be imperfect. This is everyday listening material, not an individually reviewed exam-preparation course.'
+            ]
           },
           {
-            badge: 'CREATE 02',
-            title: 'Choose a theme, two voices and optional background music',
+            badge: 'PHONE 02',
+            title: 'Your library and full-screen player',
             bullets: [
-              'Name your series and pick everyday stories, love and friendship, workplace stories, random or a custom theme. Explicitly choose English/Japanese, difficulty and roughly 3, 5, 10 or 15 minutes.',
-              'Preview host voices and background music, or choose no music. Custom mood descriptions accept up to 240 characters and are refined by the text model before Lyria generation; uncached previews also use model calls.',
-              'Series preferences become fixed after creation. Make the next episode to reuse them; create another series to change the theme or voices. Imported channels missing a production theme can complete setup once.',
-              'Check progress and failures in Messages. Keep the page open, and Android in the foreground, during production. A music-only failure keeps the voice track; available models and quotas depend on your account, beyond a simple key check.',
-            ],
+              'Go from Library to a series and an episode, then open the full-screen player. Pause, seek, skip 15 seconds, change episodes, adjust speed or choose repeat and channel playback.',
+              'Minimize to keep the phone player visible while browsing Library, Discover or Settings. Android Back closes the current layer first. Voice and music previews still play once.'
+            ]
           },
           {
-            badge: 'SAVE 03',
-            title: 'Choose the right export for listening, sharing or moving devices',
+            badge: 'TRANSCRIPT 03',
+            title: 'Follow each sentence and keep listening',
             bullets: [
-              'Download MP3 from an episode to keep its existing mixed audio without another generation call. An MP3 alone cannot restore the library.',
-              'Use Channel management → Share channel for a ZIP containing audio, transcripts and public credits. Recipients preview it under Settings → Import file and confirm the import without a key.',
-              'Save submission ZIP creates one compressed listening copy under 25MB while retaining local originals. Compressed imports require 2.6.3+; the total limit remains 50 episodes / 100 MiB.',
-              'Settings → Export backup saves the library, ordinary settings and production materials, excluding the key. Libraries do not sync automatically between devices or browsers; back up before clearing app data or uninstalling, and keep private backups private.',
-              'Mac targets macOS 13+ with Universal builds; physical Intel hardware remains untested and Apple notarization is not complete. Android 8+ needs a recent System WebView. Check the download source and follow system installation prompts without disabling security protections.',
-            ],
+              'Open Transcript for the estimated current sentence. Scrolling or selecting text pauses automatic following; Back to current sentence restores it. Sentence positions may be slightly off.',
+              'Pausing or seeking also updates the current sentence. Version 2.7.1 fixes missing highlights in some older transcripts; sentence positions remain estimates.'
+            ]
           },
-        ],
+          {
+            badge: 'SERIES 04',
+            title: 'Turn your interests into a recurring series',
+            bullets: [
+              'Name the series, choose everyday stories, love and friendship, workplace stories, random or a custom theme, then explicitly select English/Japanese, difficulty and length.',
+              'Series preferences are fixed after creation. Make the next episode to reuse them, or create another series to change them. From 2.7.1, new episode titles and summaries follow the listening language, independently of the interface.',
+              'Messages shows progress and failure details. Keep the page open and Android in the foreground during production. Failed attempts do not consume episode numbers; a music-only failure keeps the voice track.'
+            ]
+          },
+          {
+            badge: 'SOUND 05',
+            title: 'Two voices and the right background music',
+            bullets: [
+              'Choose the two host voices separately. Use no music, a preset or up to 240 characters describing a mood or scene. Custom BGM is refined into an instrumental prompt before Lyria generation; previews may also incur charges.',
+              'The same model, voice and language reuse voice previews for seven days. Reopening a saved episode does not produce it again; Regenerate explicitly makes another request.'
+            ]
+          },
+          {
+            badge: 'DISCOVER 06',
+            title: 'Find a channel and save it locally',
+            bullets: [
+              'Filter, preview and save curated channels without a key. The app does not automatically upload your episodes.',
+              'A maintainer reviews directory submissions. Later approved snapshots replace the directory entry; downloaded local copies do not update automatically. Imported channels missing a production theme can complete that setup once before continuing.'
+            ]
+          },
+          {
+            badge: 'SHARE 07',
+            title: 'MP3 and sharing ZIPs serve different purposes',
+            bullets: [
+              'Download MP3 for the finished audio and its existing BGM mix, without another generation call. An MP3 cannot restore the full library.',
+              'A channel ZIP includes finished episodes, transcripts and public credits. Recipients preview before importing and listen without a key; keys, private wishes and production intermediates are excluded. A submission ZIP compresses a listening copy below 25MB while preserving local originals. Compressed packages need 2.6.3+; sharing remains limited to 50 episodes / 100 MiB.'
+            ]
+          },
+          {
+            badge: 'BACKUP 08',
+            title: 'Your key and your library',
+            bullets: [
+              'Interface and listening languages are separate. Ordinary model settings stay on this device; the key remains in page memory, clears on refresh or exit, and is excluded from channel ZIPs and backups.',
+              'Before moving devices, use Settings → Export backup. Full backups contain ordinary settings and production materials, but no key. Save one before clearing app data or uninstalling, and keep private backups private.',
+              'The Mac Universal build targets macOS 13+ and is not Apple notarized; physical Intel hardware remains untested. Android 8+ needs a recent System WebView. Follow the system installer without disabling security protections.'
+            ]
+          }
+        ]
       },
       ja: {
         name: 'DIYFM · お便りラジオ (Letter Radio)',
-        tagline: '一通の手紙から、もうひとつの言葉へ。通勤や家事のお供に英語・日本語の2人ラジオを聴き、気に入ったら自分のテーマで番組作り。縦画面では番組を探しながら再生を続けられます。',
+        tagline: '二人のホスト、一通の架空のお便り。まずはキーなしで英語・日本語のラジオを聴き、好きなテーマで自分の番組に。音声と台本を手元に残せます。',
         tags: [
-          '英語・日本語',
+          '英語／日本語の2人ラジオ',
           'キーなしで試聴',
-          '縦画面プレーヤー',
-          'macOS · Android · Web',
+          '台本の追従と連続再生',
+          'Mac · Android · Web'
         ],
         highlights: [
-          'アカウントやキーなしで試聴。Mac / Android は英日サンプルを内蔵し、保存した完成音源をオフライン再生できます',
-          '2.7.0 は縦画面のライブラリ・番組一覧・各回の詳細・全画面再生に対応。ミニプレーヤー、推定の文ハイライト、倍速・リピートも利用可能',
-          '自分の Gemini キーでテーマ、難易度、長さと2人の声を指定。MP3・番組 ZIP・全体バックアップに対応し、制作や初回試聴は課金される場合があります',
+          'まず聴く：登録やキーなしでサンプルと公開番組を試聴。気に入った番組を保存し、Mac／Androidの内蔵サンプルはオフラインでも再生',
+          '自分の番組に：テーマ、聴く言語、難易度、約3／5／10／15分、二人の声と任意のBGMを選択',
+          '聴き続けて、手元に残す：全画面とミニプレーヤー、推定の文ハイライト、倍速・リピート、MP3・番組ZIP・ライブラリのバックアップ'
         ],
         setupSteps: [
           {
-            title: '1 · まずサンプルを聴く',
-            detail: 'Webを開くか、macOS 13+ Universal / Android 8+ APKをインストール。縦画面は「ライブラリ → サンプルのお便りを聴く」、横幅の広い画面はホームから英語・日本語を再生。登録・キーは不要です。',
+            title: '1 · 設定の前にサンプルを聴く',
+            detail: 'Webを開くか、macOS 13+ Universal版／Android 8+ APKをインストール。ホームで英語・日本語を選びます。スマホは「ライブラリ → サンプルのお便りを聴く」から。登録やキーは不要です。'
           },
           {
-            title: '2 · 番組を保存してプレーヤーを開く',
-            detail: '「見つける → ローカルに追加」で保存。縦画面のミニプレーヤーをタップすると全画面になり、台本や再生設定を開けます。設定から表示言語も変更できます。',
+            title: '2 · 気に入った番組を持ち歩く',
+            detail: '「見つける」でプレビューし、「ライブラリに追加」。スマホで各回を選び、台本で現在の文を確認したり、プレーヤーを縮小して探し続けたりできます。'
           },
           {
-            title: '3 · 制作したい時にキーを有効化',
-            detail: '設定の「制作と試聴 → 自分の API キー」で Gemini キーを有効化し、番組を開設。更新・終了でキーは消去されます。制作には通信が必要で、課金される場合があります。',
-          },
+            title: '3 · 制作したい時に自分のキーを使う',
+            detail: '設定の「制作と試聴」で自分のGeminiキーを有効化し、番組を作成。制作や未保存の声・音楽の試聴はモデルを呼び出すため、課金される場合があります。キーはページのメモリだけに置き、更新・終了で消去します。'
+          }
         ],
         usageGuide: [
           {
             badge: '聴く 01',
-            title: '完成した英日お便り番組で、すきま時間にリスニング',
+            title: '完成したお便りから始める',
             bullets: [
-              'サンプルと公開番組の再生はキー不要。気に入った番組をローカルに追加できます。クイズ、録音、音読や連続利用の記録は求めません。',
-              '2.7.0 の縦画面はライブラリ → 番組一覧 → 各回の詳細 → 全画面再生。番組検索やページ移動中もミニプレーヤーで完成音源を再生し、Android の戻る操作は現在の階層を先に閉じます。',
-              '台本と再生設定は必要な時に開き、倍速・1曲リピート・番組内連続再生を選択。文ハイライトは推定位置です。手動スクロール後は「現在の文に戻る」で追従を再開します。',
-              'Web の初回読み込みは通信が必要。Mac / Android の内蔵サンプルと保存済み音源は、アプリを開ける環境ならオフライン再生できます。架空の手紙と合成音声のため、不自然な表現や発音が残る場合があります。',
-            ],
+              'サンプルと公開番組はキーなしで聴けます。二人のホストが英語または日本語で架空のお便りを語り、録音、音読、問題や連続利用の記録は求めません。',
+              'Mac／Androidはサンプルを内蔵し、保存した完成音源はオフライン再生できます。Webの初回読み込みには通信が必要。端末・ブラウザごとにライブラリは独立しています。',
+              'AIによる表現や発音には不自然さが残ることがあります。日常のリスニング向けで、一篇ずつ人が校正した試験対策教材ではありません。'
+            ]
           },
           {
-            badge: '作る 02',
-            title: 'テーマと2人の声、任意のBGMを選んで自分の番組に',
+            badge: 'スマホ 02',
+            title: 'ライブラリと全画面プレーヤー',
             bullets: [
-              '番組名、日常・恋愛と友情・仕事・ランダム・自由テーマを選び、英語か日本語、難易度、約3 / 5 / 10 / 15分を指定します。',
-              '声と底楽を試聴して選択し、音楽なしにもできます。自由な音楽シーンは240文字まで。テキストモデルが整えて Lyria へ渡すため、未保存の声・音楽試聴もモデルを利用します。',
-              '開設後のテーマ、言語、難易度、長さ、声とBGMは固定。「次の回を制作」で継続し、変更する時は別番組を開設します。取り込んだ番組に制作テーマがない場合は一度だけ補えます。',
-              '進行と失敗内容は「メッセージ」で確認。制作中はページを開いたまま、Android は前面を保ちます。音楽だけ失敗した時は会話音声を残します。キー確認だけで全モデルの利用可否は保証されません。',
-            ],
+              'ライブラリから番組と各回を選び、全画面プレーヤーへ。停止・シーク・15秒送り戻し・前後の回・倍速・リピート・番組内連続再生を操作できます。',
+              '縮小するとミニプレーヤーを残し、ライブラリ・「見つける」・設定を見ながら完成音源を再生できます。Androidの戻る操作は現在の階層を先に閉じ、声やBGMの試聴は1回だけ再生します。'
+            ]
           },
           {
-            badge: '残す 03',
-            title: 'MP3・共有ZIP・全体バックアップを使い分ける',
+            badge: '台本 03',
+            title: '一文ずつ追い、縮小しても聴き続ける',
             bullets: [
-              '各回の MP3 ダウンロードは既存のBGM込み音源を保存し、追加の生成は行いません。MP3だけではライブラリ全体を復元できません。',
-              '「番組管理 → 番組を共有」で台本・音声・公開クレジット入りZIPを出力。受け手は「設定 → ファイルをインポート」で内容を確認して取り込み、キーなしで聴けます。',
-              '投稿用ZIPは25MB未満の1ファイルに圧縮し、ローカルの元音声は保持。圧縮版の読み込みは2.6.3以降で、全体上限は50回 / 100 MiBです。',
-              '機種変更は「設定 → バックアップを出力」。通常設定と制作素材も含み、キーは含みません。端末・ブラウザ間の自動同期はないため、データ消去や削除前に保存し、私的なバックアップは公開しないでください。',
-              'Mac は macOS 13+ の Universal 版。Intel 実機は未検証で Apple 公証は未完了です。Android 8+ は新しい System WebView が必要。入手元を確認し、システムの保護を無効化せず案内に従って導入します。',
-            ],
+              '「台本」を開くと推定の現在文をハイライト。手動スクロールや文字選択で追従が止まり、「再生中の文へ」で再開します。文の位置には多少のずれがあります。',
+              '一時停止や再生位置の変更でも現在の文を更新します。2.7.1では一部の古い台本でハイライトが出ない問題を修正しましたが、文の位置は推定です。'
+            ]
           },
-        ],
+          {
+            badge: '番組 04',
+            title: '好きな題材を続けて聴ける番組に',
+            bullets: [
+              '番組名と、日常・恋愛と友情・仕事・ランダム・自由テーマを選び、英語／日本語、難易度、長さを明示します。',
+              '開設後の設定は固定です。「次の回を制作」で続け、変更したい時は別番組を作ります。2.7.1以降、新しい回のタイトルと概要は表示言語に関係なく、番組の聴く言語に従います。',
+              '進行と失敗の詳細は「メッセージ」に表示。制作中はページを開いたまま、Androidは前面を保ちます。失敗した試行は話数に含めず、BGMだけ失敗した場合は会話音声を残します。'
+            ]
+          },
+          {
+            badge: '音 05',
+            title: '二人の声に、ぴったりのBGMを',
+            bullets: [
+              '二人の声を別々に選び、音楽なし・プリセット・240文字までの自由な音楽シーンを指定。自由BGMは器楽用のプロンプトに整えてからLyriaで生成します。試聴も課金対象になり得ます。',
+              '同じモデル・声・言語の試聴は7日間再利用します。保存した番組を開き直しても再制作せず、「再生成」を選んだ時に新しいリクエストを送ります。'
+            ]
+          },
+          {
+            badge: '見つける 06',
+            title: '気に入った番組を手元に保存',
+            bullets: [
+              '聴く言語で絞り、キーなしで公開番組をプレビューして保存。自分の番組が自動的にアップロードされることはありません。',
+              '公開番組は管理者が確認して掲載します。新しい版は一覧のスナップショットを置き換えますが、端末の保存済み番組は自動更新しません。取り込んだ番組に制作テーマがない時は、一度だけ補って続けられます。'
+            ]
+          },
+          {
+            badge: '共有 07',
+            title: 'MP3と共有ZIPを使い分ける',
+            bullets: [
+              'MP3は既存BGM込みの完成音源を保存し、再生成しません。MP3だけではライブラリ全体を復元できません。',
+              '番組ZIPは完成音声・台本・公開クレジットを含み、受け手は確認して取り込み、キーなしで聴けます。キー、私的な希望や制作途中の素材は含みません。投稿用ZIPは元音声を保ったまま25MB未満の聴取用コピーに圧縮。圧縮版の取り込みは2.6.3以降、共有全体は50回／100 MiBまでです。'
+            ]
+          },
+          {
+            badge: '保存 08',
+            title: '自分のキー、自分のライブラリ',
+            bullets: [
+              '表示言語と聴く言語は別々です。通常のモデル設定は端末に保存し、キーはページのメモリだけに置き、更新・終了で消去。共有ZIPやバックアップには含みません。',
+              '端末を移る前に「設定 → バックアップを出力」。通常設定と制作素材も含みますが、キーは含みません。データ消去・アンインストール前に保存し、私的なバックアップは公開しないでください。',
+              'Mac Universal版はmacOS 13+向けで、Apple公証は未完了、Intel実機は未検証です。Android 8+は新しいSystem WebViewが必要。システムの保護を無効化せず案内に従って導入します。'
+            ]
+          }
+        ]
       },
       zh: {
         name: 'DIYFM · 来信电台 (Letter Radio)',
-        tagline: '听一封来信，走进另一种语言。英日双主播陪你通勤、做家务：先免 Key 听样例与精选，再按自己的主题制作栏目；手机竖屏也能边翻节目库边听。',
+        tagline: '通勤、做家务时，听两位主持聊一封来信。先免 Key 试听英语或日语样例，再按自己的主题制作电台；边听边看台本，把喜欢的节目带走。',
         tags: [
-          '英日双主播',
+          '英语／日语双主播',
           '免 Key 先听',
-          '竖屏播放器',
-          'macOS · Android · Web',
+          '逐句跟随与连播',
+          'Mac · Android · Web'
         ],
         highlights: [
-          '不用注册或填写 Key 即可试听；Mac / Android 内置英日样例，精选频道可加入本地，已保存成片可离线重播',
-          '2.7.0 竖屏节目库 → 栏目列表 → 单集详情 → 全屏播放器，迷你条持续播放；台本估算逐句高亮，支持倍速、单曲循环与频道连播',
-          '用自己的 Gemini Key 定制主题、难度、时长和双主播声线；支持 MP3、频道 ZIP 与整库备份，制作及首次声音／音乐试听可能计费',
+          '先听再决定：样例与精选无需账号或 Key，喜欢的频道可加入本地；Mac、Android 内置样例可离线试听',
+          '按兴趣做电台：主题、目标语言、难度、约 3／5／10／15 分钟，搭配两位主持的声音和可选底乐',
+          '听得下去，也带得走：手机全屏与迷你播放器、估算逐句跟随、倍速和连播；支持 MP3、频道 ZIP 与整库备份'
         ],
         setupSteps: [
           {
-            title: '① 先听一封样例来信',
-            detail: '打开网页，或安装 macOS 13+ 通用包 / Android 8+ APK。竖屏在「节目库 → 先听一封样例来信」选英语或日语；宽屏从首页播放，不用注册或填 Key。',
+            title: '① 打开就能先听',
+            detail: '打开网页版，或安装 macOS 13+ 通用版／Android 8+ APK。首页选择英语或日语；手机从「节目库 → 先听一封样例来信」进入。无需注册或填写 Key。'
           },
           {
-            title: '② 收藏节目，展开播放器',
-            detail: '到「精选 → 加入本地」保存频道。竖屏点击迷你播放条打开全屏播放器，按需展开「台本」与「播放设置」；在 Settings 可切换中文界面。',
+            title: '② 收藏一档自己的随身电台',
+            detail: '在「精选」预览频道，再「加入本地」。手机点选单集开始播放；展开台本看当前句，收起播放器后可继续浏览节目库。'
           },
           {
-            title: '③ 想自己制作，再启用 Key',
-            detail: '在「设置 → 制作与试听 → 你的 API Key」启用自己的 Gemini Key，再「开设栏目」。Key 刷新或退出后清除；制作需联网并可能计费。',
-          },
+            title: '③ 想制作时，再启用自己的 Key',
+            detail: '在「设置 → 制作与试听」启用自己的 Gemini Key，再「开设栏目」。制作及未缓存的声音／音乐试听会调用模型，可能计费；Key 只在本页内存，刷新或退出后清除。'
+          }
         ],
         usageGuide: [
           {
             badge: '收听 01',
-            title: '先听现成节目，把零碎时间变成英日泛听',
+            title: '从一封现成来信开始',
             bullets: [
-              '样例与精选免 Key：先试听英语或日语虚构来信，再将喜欢的精选频道加入本地；不要求答题、录音、跟读或打卡。',
-              '2.7.0 竖屏收听路径：节目库可搜索栏目，进入栏目选集，再看单集详情；播放收成迷你条后，在竖屏页面之间切换时成片继续播放。Android 返回键先关闭当前层级。',
-              '按需打开台本与播放设置：可调倍速、单曲循环，或按栏目列表顺序连播。句子高亮为估算同步；手动滚动、选词会暂停跟随，点「回到当前句」恢复。',
-              '离线范围说清楚：网页首次载入需联网，Mac / Android 内置样例可离线试听；应用能打开时，已保存成片可以离线听。AI 虚构来信与合成发音适合日常泛听，表达可能不自然。',
-            ],
+              '样例和精选频道都可以免 Key 收听。节目是两位主持围绕虚构来信展开的英语或日语对话，不要求录音、跟读、做题或打卡。',
+              'Mac／Android 内置样例；保存到本地的成片可离线重播。网页第一次载入需联网，不同设备和浏览器的节目库各自独立。',
+              'AI 合成的表达与发音可能不够自然，适合日常泛听；不是经过逐篇人工校对的考试教材。'
+            ]
           },
           {
-            badge: '制作 02',
-            title: '开设自己的栏目，先选声音与底乐，再制作第一期',
+            badge: '随身 02',
+            title: '手机节目库与全屏播放器',
             bullets: [
-              '给栏目一个固定口味：填名称，选生活趣事、恋爱与友情、职场见闻、随机或自定义主题；明确选择英语或日语、难度与约 3 / 5 / 10 / 15 分钟时长。',
-              '双主播与底乐可试听：选择主持搭档与底乐风格，也可无底乐；自定义音乐场景最多 240 字，经文本模型润色后由 Lyria 生成。首次未缓存试听与音乐生成也会调用模型。',
-              '一期开好，后续沿用：栏目开设后主题、语种、难度、时长与声音设定固定；点「制作新一期」继续，想换设定就另开栏目。导入频道缺主题时，可先补一次设定。',
-              '到「消息」查看制作进度和失败详情：制作时保持网页打开，Android 保持前台；底乐单独失败会保留纯人声成片。可用模型与额度取决于你的账号，Key 检查不代表所有生成能力可用。',
-            ],
+              '手机从节目库进入栏目，选集后展开全屏播放器；可暂停、拖动进度、前后跳 15 秒、切换单集，以及调整倍速和循环模式。',
+              '收起后保留迷你播放条，手机切换节目库、精选和设置时已保存成片继续播放；Android 返回键先关闭当前层级。声音／底乐试听仍只播放一次。'
+            ]
           },
           {
-            badge: '保存 03',
-            title: '分清 MP3、频道分享包与整库备份，换设备前留一份',
+            badge: '台本 03',
+            title: '逐句跟随，收起后继续听',
             bullets: [
-              '只留音频：单集「下载 MP3」保留已有成片及底乐混音，不重新调用生成模型；MP3 不能还原整个节目库。',
-              '分享给朋友：在「频道管理 → 分享频道」导出带台本、音频和公开署名的 ZIP；接收方到「设置 → 导入文件」先预览再确认，无需 Key。',
-              '提交精选可保存一个投稿 ZIP：自动压缩收听副本为小于 25MB 的单文件，本地原音频保留；压缩包需 2.6.3+ 读取，总计仍限 50 集 / 100 MiB。',
-              '换设备用「设置 → 导出备份」：整库备份含普通设置与制作材料，不含 Key；库在各浏览器与设备间独立，不自动云同步。清理站点数据或卸载前先备份，私人备份不要直接公开。',
-              '安装边界：Mac 通用包面向 macOS 13+，Intel 实机尚未验证，当前未完成 Apple 公证；Android 8+ 需较新的 System WebView。确认下载来源后按系统提示安装，无需关闭系统安全保护。',
-            ],
+              '打开「台本」查看估算的当前句。手动滚动、选词会暂停自动跟随，点「回到当前句」恢复；高亮位置可能略有偏差。',
+              '暂停或拖动播放进度时，当前句也会更新；2.7.1 修复了部分旧台本没有高亮的问题，句子位置仍为估算。'
+            ]
           },
-        ],
-      },
-    },
+          {
+            badge: '栏目 04',
+            title: '把自己的题材，做成固定栏目',
+            bullets: [
+              '先填栏目名称，选生活趣事、恋爱与友情、职场见闻、随机或自定义主题，再明确选择英语／日语、难度和时长。',
+              '栏目设定开设后固定，后续点「制作新一期」沿用；想换主题、语言或声音就另开栏目。2.7.1 起，新一期标题和简介跟随栏目目标语言，不受界面语言影响。',
+              '进度和失败详情都在「消息」。制作时保持网页打开、Android 保持前台；失败记录不占期号，底乐单独失败会保留纯人声成片。'
+            ]
+          },
+          {
+            badge: '声音 05',
+            title: '两位主持，配上合适的底乐',
+            bullets: [
+              '双主播声线可分别选择，底乐可关闭、使用预设，或输入最多 240 字的场景关键词。自定义底乐会先整理器乐提示词，再由 Lyria 生成；试听也可能计费。',
+              '同一模型、声线和语言会复用 7 天内的试听。再次查看已保存节目不会重新制作；点重新生成才会再次请求服务。'
+            ]
+          },
+          {
+            badge: '精选 06',
+            title: '发现频道，加入自己的本地电台',
+            bullets: [
+              '在精选里按语言筛选、预览并加入本地，不需要 Key，也不会自动上传你的节目。',
+              '精选由维护者审核上架。相同栏目更新后，目录会替换旧快照；已下载到本机的版本不会自动更新。导入频道若缺制作主题，可以先补一次设定再继续制作。'
+            ]
+          },
+          {
+            badge: '分享 07',
+            title: 'MP3 与分享 ZIP，各有用途',
+            bullets: [
+              '只想留音频就下载 MP3：保留已有底乐混音，不重新生成；MP3 无法还原整个节目库。',
+              '分享频道 ZIP 包含成片、台本与公开署名，接收方先预览再导入，免 Key 收听；不包含 Key、私人愿望和制作中间材料。投稿可另存一个小于 25MB 的压缩 ZIP，本地原音频保留；压缩版需 2.6.3+，分享总上限为 50 集／100 MiB。'
+            ]
+          },
+          {
+            badge: '备份 08',
+            title: '自己的 Key，自己的节目库',
+            bullets: [
+              '界面语言与收听语言分开。普通模型设置会保存在当前设备；Key 只在本页内存，刷新或退出后清除，不会进入分享包或备份。',
+              '换设备前到「设置 → 导出备份」。整库备份含普通设置与制作材料，不含 Key；清理应用数据或卸载前先保存，私人备份不要直接公开。',
+              'Mac 通用包适用于 macOS 13+，当前未完成 Apple 公证，Intel 实机尚未验证；Android 8+ 需要较新的 System WebView。按系统提示安装，不必关闭系统安全保护。'
+            ]
+          }
+        ]
+      }
+    }
   },
 
   {

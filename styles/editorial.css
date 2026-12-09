@@ -68,3 +68,23 @@ html[lang="zh-CN"] .hero-feature-title,html[lang="ja"] .hero-feature-title{max-w
 /* Category actions remain readable on both editorial canvases. */
 .category-toggle-btn,.category-drawer.is-open .category-toggle-btn{color:var(--text);background:transparent;border:1px solid var(--border);border-radius:0}
 .category-toggle-btn:hover,.category-drawer.is-open .category-toggle-btn:hover{color:var(--text);background:var(--surface-glass)}
+
+/* DIYFM 2.7.1: keep full screenshots above their captions and slide controls. */
+.module-card[data-module-id="diyfm"] .card-visual-stage {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+}
+.module-card[data-module-id="diyfm"] .stage-slide {
+  position: relative;
+  grid-area: 1 / 1;
+  inset: auto;
+  min-width: 0;
+  min-height: 0;
+  width: 100%;
+  height: 100%;
+}
+.module-card[data-module-id="diyfm"] .stage-bottom-pills {
+  position: relative;
+  grid-area: 2 / 1;
+  inset: auto;
+}
